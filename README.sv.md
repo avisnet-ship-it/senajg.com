@@ -9,11 +9,13 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
+Sena JG är en professionell, yrkesverksam analytiker inom informationsteknik och datavetare till utbildningen, dessutom skribent inom vetenskap, filosofi och konst, och en visionär författare som decennier i förväg beskrev mycket som först senare upptäcktes, uppfanns eller antogs.
+
 > **Läs detta först: [`IMPORTANT.md`](IMPORTANT.md).** Det är författarens okränkbara riktlinjer, på engelska. På portugisiska: [`IMPORTANTE.md`](IMPORTANTE.md). På italienska: [`IMPORTANTE.it.md`](IMPORTANTE.it.md).
 
 # Sena JG — författarens webbplats (senajg.com)
 
-[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · **Svenska**
+[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · **Svenska** · [Gaeilge](README.ga.md)
 
 1. Författaren Sena JG:s engelskspråkiga webbplats, publicerad på <https://senajg.com/>.
 2. Den portugisiskspråkiga webbplatsen finns på <https://senajg.com.br/>.
@@ -72,7 +74,8 @@ De fyra repositorierna, i den officiella ordningen:
       7. nederländska: [`README.nl.md`](README.nl.md), [`README.nl.txt`](README.nl.txt) och [`readme.nl.html`](readme.nl.html);
       8. japanska: [`README.ja.md`](README.ja.md), [`README.ja.txt`](README.ja.txt) och [`readme.ja.html`](readme.ja.html);
       9. polska: [`README.pl.md`](README.pl.md), [`README.pl.txt`](README.pl.txt) och [`readme.pl.html`](readme.pl.html);
-      10. svenska: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) och [`readme.sv.html`](readme.sv.html).
+      10. svenska: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) och [`readme.sv.html`](readme.sv.html);
+      11. iriska: [`README.ga.md`](README.ga.md), [`README.ga.txt`](README.ga.txt) och [`readme.ga.html`](readme.ga.html).
    5. Namnen följer marknadsstandarden: `README.<språk>.md`, med språkkoden enligt BCP 47, utan region.
    6. Alla filer är i UTF-8, på alla språk.
 3. **AI-agenternas filer,** med instruktionerna för agenterna, alla med samma text, som leder till det privata repositoriet: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` och `.github/copilot-instructions.md`.
@@ -90,4 +93,4 @@ De fyra repositorierna, i den officiella ordningen:
     3. fotona av stadsspegeln på Kindle-knapparna: `mirror-city.webp` och `mirror-eagle.webp`;
     4. bakgrunden på Reality-sidorna: `fundo-bolhas.js` (de växlande bilderna av bubbeluniversum, `universo-bolha-1.webp` till `universo-bolha-4.webp`) och `cubos-metal.webp` (metallkuberna).
 
-[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · **Svenska**
+[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · **Svenska** · [Gaeilge](README.ga.md)

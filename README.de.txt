@@ -7,12 +7,14 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG ist ein professioneller, praktizierender Analyst für Informationstechnologie und ausgebildeter Informatiker, außerdem ein Autor zu Wissenschaft, Philosophie und Kunst und ein visionärer Autor, der Jahrzehnte im Voraus vieles beschrieben hat, was erst später entdeckt, erfunden oder vermutet wurde.
+
 Bitte zuerst lesen: IMPORTANT.md. Das sind die unverbrüchlichen Richtlinien des Autors, auf Englisch. Auf Portugiesisch: IMPORTANTE.md. Auf Italienisch: IMPORTANTE.it.md.
 
 Sena JG — die Website des Autors (senajg.com)
 =============================================
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)
 
 1. Die englischsprachige Website des Autors Sena JG, veröffentlicht unter <https://senajg.com/>.
 2. Die portugiesischsprachige Website ist unter <https://senajg.com.br/>.
@@ -74,7 +76,8 @@ Dateien
       7. Niederländisch: README.nl.md, README.nl.txt und readme.nl.html;
       8. Japanisch: README.ja.md, README.ja.txt und readme.ja.html;
       9. Polnisch: README.pl.md, README.pl.txt und readme.pl.html;
-      10. Schwedisch: README.sv.md, README.sv.txt und readme.sv.html.
+      10. Schwedisch: README.sv.md, README.sv.txt und readme.sv.html;
+      11. Irisch: README.ga.md, README.ga.txt und readme.ga.html.
    5. Die Namen folgen dem Marktstandard: README.<Sprache>.md, mit dem BCP-47-Sprachcode, ohne die Region.
    6. Alle Dateien sind in UTF-8, in allen Sprachen.
 3. Die Dateien für KI-Agenten, mit den Anweisungen für die Agenten, alle mit demselben Text, die zum privaten Repository führen: AGENTS.md, CLAUDE.md, GEMINI.md und .github/copilot-instructions.md.
@@ -92,4 +95,4 @@ Dateien
     3. die Fotos des Stadtspiegels auf den Kindle-Schaltflächen: mirror-city.webp und mirror-eagle.webp;
     4. der Hintergrund der Reality-Seiten: fundo-bolhas.js (die wechselnden Bilder der Blasenuniversen, universo-bolha-1.webp bis universo-bolha-4.webp) und cubos-metal.webp (die Metallwürfel).
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)

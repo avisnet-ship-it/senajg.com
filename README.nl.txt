@@ -7,12 +7,14 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG is een professionele, praktiserende analist in informatietechnologie en van opleiding informaticus, daarnaast schrijver over wetenschap, filosofie en kunst, en een visionaire auteur die decennia van tevoren veel beschreef wat pas later werd ontdekt, uitgevonden of vermoed.
+
 Lees dit eerst: IMPORTANT.md. Dit zijn de onschendbare richtlijnen van de auteur, in het Engels. In het Portugees: IMPORTANTE.md. In het Italiaans: IMPORTANTE.it.md.
 
 Sena JG — de website van de auteur (senajg.com)
 ===============================================
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)
 
 1. De Engelstalige website van de auteur Sena JG, gepubliceerd op <https://senajg.com/>.
 2. De Portugeestalige website staat op <https://senajg.com.br/>.
@@ -74,7 +76,8 @@ Bestanden
       7. Nederlands: README.nl.md, README.nl.txt en readme.nl.html;
       8. Japans: README.ja.md, README.ja.txt en readme.ja.html;
       9. Pools: README.pl.md, README.pl.txt en readme.pl.html;
-      10. Zweeds: README.sv.md, README.sv.txt en readme.sv.html.
+      10. Zweeds: README.sv.md, README.sv.txt en readme.sv.html;
+      11. Iers: README.ga.md, README.ga.txt en readme.ga.html.
    5. De namen volgen de marktstandaard: README.<taal>.md, met de BCP 47-taalcode, zonder de regio.
    6. Alle bestanden zijn in UTF-8, in alle talen.
 3. De bestanden voor AI-agents, met de instructies voor de agents, allemaal met dezelfde tekst, die naar de privérepository leiden: AGENTS.md, CLAUDE.md, GEMINI.md en .github/copilot-instructions.md.
@@ -92,4 +95,4 @@ Bestanden
     3. de foto's van de stadsspiegel op de Kindle-knoppen: mirror-city.webp en mirror-eagle.webp;
     4. de achtergrond van de Reality-pagina's: fundo-bolhas.js (de afwisselende beelden van bellenuniversums, universo-bolha-1.webp tot en met universo-bolha-4.webp) en cubos-metal.webp (de metalen kubussen).
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)

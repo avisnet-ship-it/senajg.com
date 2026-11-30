@@ -7,12 +7,14 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG は、現役のプロフェッショナルな情報技術アナリストであり、計算機科学を学んだコンピューター科学者です。また、科学・哲学・芸術について書く作家であり、のちになって初めて発見・発明・推測された多くのことを数十年も前に記述した、先見性のある著者でもあります。
+
 最初にお読みください：IMPORTANT.md。 著者の破ってはならないガイドラインです（英語）。ポルトガル語版：IMPORTANTE.md。イタリア語版：IMPORTANTE.it.md。
 
 Sena JG — 著者のウェブサイト（senajg.com）
 ===============================
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)
 
 1. 著者 Sena JG の英語のウェブサイトです。<https://senajg.com/> で公開しています。
 2. ポルトガル語のウェブサイトは <https://senajg.com.br/> にあります。
@@ -75,6 +77,7 @@ SenaJG のエコシステム
       8. 日本語：README.ja.md、README.ja.txt、readme.ja.html
       9. ポーランド語：README.pl.md、README.pl.txt、readme.pl.html
       10. スウェーデン語：README.sv.md、README.sv.txt、readme.sv.html
+      11. アイルランド語：README.ga.md、README.ga.txt、readme.ga.html
    5. 名前は業界の標準に従います：README.<言語>.md。言語は BCP 47 の言語コードで、地域は付けません。
    6. すべてのファイルは、どの言語でも UTF-8 です。
 3. AI エージェント用のファイル： エージェントへの指示が書かれ、すべて同じ内容で、非公開リポジトリへ案内します：AGENTS.md、CLAUDE.md、GEMINI.md、.github/copilot-instructions.md。
@@ -92,4 +95,4 @@ SenaJG のエコシステム
     3. Kindle ボタンの街の鏡の写真：mirror-city.webp と mirror-eagle.webp
     4. Reality のページの背景：fundo-bolhas.js（入れ替わる泡宇宙の画像、universo-bolha-1.webp から universo-bolha-4.webp まで）と cubos-metal.webp（金属の立方体）
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)

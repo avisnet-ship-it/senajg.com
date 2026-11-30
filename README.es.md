@@ -9,11 +9,13 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
+Sena JG es analista de tecnologías de la información, profesional en activo, e informático de formación, además de escritor sobre ciencia, filosofía y artes, y un autor visionario que describió, con décadas de antelación, muchas cosas que solo después fueron descubiertas, inventadas o conjeturadas.
+
 > **Lea esto primero: [`IMPORTANT.md`](IMPORTANT.md).** Son las directrices inquebrantables del autor, en inglés. En portugués: [`IMPORTANTE.md`](IMPORTANTE.md). En italiano: [`IMPORTANTE.it.md`](IMPORTANTE.it.md).
 
 # Sena JG — el sitio del autor (senajg.com)
 
-[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md)
+[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md) · [Gaeilge](README.ga.md)
 
 1. El sitio en inglés del autor Sena JG, publicado en <https://senajg.com/>.
 2. El sitio en portugués está en <https://senajg.com.br/>.
@@ -72,7 +74,8 @@ Los cuatro repositorios, en el orden oficial:
       7. neerlandés: [`README.nl.md`](README.nl.md), [`README.nl.txt`](README.nl.txt) y [`readme.nl.html`](readme.nl.html);
       8. japonés: [`README.ja.md`](README.ja.md), [`README.ja.txt`](README.ja.txt) y [`readme.ja.html`](readme.ja.html);
       9. polaco: [`README.pl.md`](README.pl.md), [`README.pl.txt`](README.pl.txt) y [`readme.pl.html`](readme.pl.html);
-      10. sueco: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) y [`readme.sv.html`](readme.sv.html).
+      10. sueco: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) y [`readme.sv.html`](readme.sv.html);
+      11. irlandés: [`README.ga.md`](README.ga.md), [`README.ga.txt`](README.ga.txt) y [`readme.ga.html`](readme.ga.html).
    5. Los nombres siguen el estándar del mercado: `README.<idioma>.md`, con el código de idioma BCP 47, sin la región.
    6. Todos los archivos están en UTF-8, en todos los idiomas.
 3. **Los archivos de los agentes de IA,** con las instrucciones para los agentes, todos con el mismo texto, que llevan al repositorio privado: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` y `.github/copilot-instructions.md`.
@@ -90,4 +93,4 @@ Los cuatro repositorios, en el orden oficial:
     3. las fotos del espejo de la ciudad de los botones de Kindle: `mirror-city.webp` y `mirror-eagle.webp`;
     4. el fondo de las páginas de la Realidad: `fundo-bolhas.js` (las imágenes de universos burbuja que se turnan, de `universo-bolha-1.webp` a `universo-bolha-4.webp`) y `cubos-metal.webp` (los cubos de metal).
 
-[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md)
+[English](README.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md) · [Gaeilge](README.ga.md)

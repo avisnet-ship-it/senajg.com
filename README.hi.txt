@@ -7,12 +7,14 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG सूचना प्रौद्योगिकी के पेशेवर, कार्यरत विश्लेषक और प्रशिक्षण से कंप्यूटर वैज्ञानिक हैं; साथ ही वे विज्ञान, दर्शन और कलाओं पर लिखने वाले लेखक हैं, और एक दूरदर्शी लेखक, जिन्होंने दशकों पहले ही बहुत कुछ वर्णित कर दिया था, जो बाद में ही खोजा, आविष्कृत या अनुमानित किया गया।
+
 पहले इसे पढ़ें: IMPORTANT.md। ये लेखक के अटूट दिशानिर्देश हैं, अंग्रेज़ी में। पुर्तगाली में: IMPORTANTE.md। इतालवी में: IMPORTANTE.it.md।
 
 Sena JG — लेखक की वेबसाइट (senajg.com)
 ======================================
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)
 
 1. लेखक Sena JG की अंग्रेज़ी वेबसाइट, जो <https://senajg.com/> पर प्रकाशित है।
 2. पुर्तगाली वेबसाइट <https://senajg.com.br/> पर है।
@@ -74,7 +76,8 @@ SenaJG इकोसिस्टम
       7. डच: README.nl.md, README.nl.txt और readme.nl.html;
       8. जापानी: README.ja.md, README.ja.txt और readme.ja.html;
       9. पोलिश: README.pl.md, README.pl.txt और readme.pl.html;
-      10. स्वीडिश: README.sv.md, README.sv.txt और readme.sv.html।
+      10. स्वीडिश: README.sv.md, README.sv.txt और readme.sv.html;
+      11. आयरिश: README.ga.md, README.ga.txt और readme.ga.html।
    5. नाम बाज़ार के मानक का पालन करते हैं: README.<भाषा>.md, BCP 47 भाषा कोड के साथ, क्षेत्र के बिना।
    6. सभी फ़ाइलें, सभी भाषाओं में, UTF-8 में हैं।
 3. AI एजेंटों की फ़ाइलें, एजेंटों के लिए निर्देशों के साथ, सब एक ही पाठ के साथ, जो निजी रिपॉज़िटरी तक ले जाती हैं: AGENTS.md, CLAUDE.md, GEMINI.md और .github/copilot-instructions.md।
@@ -92,4 +95,4 @@ SenaJG इकोसिस्टम
     3. Kindle बटनों के शहर के दर्पण की तस्वीरें: mirror-city.webp और mirror-eagle.webp;
     4. Reality पेजों की पृष्ठभूमि: fundo-bolhas.js (बारी-बारी से बदलने वाली बुलबुला-ब्रह्मांड की तस्वीरें, universo-bolha-1.webp से universo-bolha-4.webp तक) और cubos-metal.webp (धातु के घन)।
 
-English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português (README.pt.md) · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md) · Gaeilge (README.ga.md)

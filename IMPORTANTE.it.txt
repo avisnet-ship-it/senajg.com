@@ -7,6 +7,8 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività, e Informatico per formazione, oltre che scrittore di Scienza, Filosofia e Arti; è stato un autore visionario, che ha descritto con decenni di anticipo molte cose scoperte, inventate o ipotizzate solo in seguito.
+
 IMPORTANTE: Linee guida inviolabili
 ===================================
 
@@ -89,8 +91,9 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
    3. Le traduzioni, con i nomi dello standard di mercato:
       1. README.<lingua>.md e README.<lingua>.txt;
       2. la lingua è il codice BCP 47, senza la regione: README.pt.md e README.pt.txt, in portoghese del Brasile, nei quattro repository;
-      3. nei due siti, una traduzione per ogni lingua dei paesi in cui Amazon vende i libri pubblicati con KDP: eBook Kindle, libri in brossura (paperback) o con copertina rigida (17 negozi, 11 lingue);
-      4. ogni leggimi ha, sotto il titolo e alla fine, i link allo stesso leggimi nelle altre lingue.
+      3. in senajg.com, una traduzione per ogni lingua dei paesi in cui Amazon vende i libri pubblicati con KDP: eBook Kindle, libri in brossura (paperback) o con copertina rigida (17 negozi, 12 lingue); in senajg.com.br, solo il portoghese, il testo principale e canonico, anche con il nome portoghese (LEIAME.md, LEIAME.txt e leiame.html, la pagina canonica), e l'inglese come riserva (decisione dell'autore, 28/11/2026);
+      4. ogni leggimi ha, sotto il titolo e alla fine, i link allo stesso leggimi nelle altre lingue;
+      5. una traduzione per lingua, non per paese: lo spagnolo serve la Spagna, il Messico, l'Argentina, gli altri paesi di lingua spagnola e i latinos degli Stati Uniti; il portoghese del Brasile serve il Portogallo e gli altri paesi di lingua portoghese; l'italiano serve anche la Svizzera. L'Irlanda ha la sua traduzione, in irlandese, perché l'irlandese non è l'inglese (decisione dell'autore, 28/11/2026). Se un giorno servisse una versione per un paese, si può fare (decisione dell'autore, 27/11/2026).
    4. Nei due siti e nel laboratorio, le pagine:
       1. readme.html e un readme.<lingua>.html per ogni traduzione;
       2. sono il testo canonico di pubblicazione;
@@ -102,6 +105,12 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
    2. Il .txt si estrae sempre dal .md, senza la formattazione.
    3. L'.html del leggimi si fa sempre a partire dal .md.
    4. Il programma che fa le due cose è tools/gen_leia_me.py, nel repository privato.
+   5. Una lingua per file, come chiede Google; più lingue in un file solo in casi rari (decisione dell'autore, 28/11/2026).
+   6. Il leggimi, queste linee guida e il profilo hanno sempre le tre versioni, con lo stesso nome (decisione dell'autore, 28/11/2026):
+      1. il .md, la versione principale, dove si costruisce il testo;
+      2. l'.html, equivalente e formattato, con il canonical, che va nella sitemap;
+      3. il .txt, equivalente, semplice e diretto.
+   7. I nomi e le lettere maiuscole e minuscole seguono lo standard di mercato.
 5. Le copie:
    1. Sono sempre aggiornate.
    2. Dove una copia è già identica, non si scrive nulla e non cambia nulla.
@@ -149,6 +158,15 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
    1. ABOUT.md, SOBRE.md e CHI-SONO.md, nella radice del repository privato;
    2. la fine di docs/tech-stack.md e di docs/domains.md, nel repository privato;
    3. le pagine "Sobre o autor", "About the author" e "Chi è l'autore", quando saranno pubblicate.
+5. Aggiornamento del 27/11/2026 (decisione dell'autore): il testo del visionario può essere anche in tutti i repository: nel leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA.
+   1. Viene al livello 3, sotto la descrizione professionale dell'autore:
+      1. livello 1: i titoli di informatica, in inglese (l'intestazione);
+      2. livello 2: sviluppatore del primo strumento CASE 3D al mondo;
+      3. livello 3: il visionario.
+   2. Tutto questo è vero e dimostrabile, e niente di questo compromette la sicurezza dell'autore.
+   3. Ciò che riguarda la sicurezza dell'autore non entra mai in nessun repository.
+   4. Il testo del visionario va per intero, senza riassunto, subito sotto l'intestazione: in ogni leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA (decisione dell'autore, 28/11/2026).
+   5. Nelle pagine Chi sono, arriva con evidenziazioni dorate, stellari e cosmiche, in sfumature di blu profondo, blu marino e azzurro cielo, e con il neon (direttiva dell'autore, 28/11/2026).
 
 9. Come gli agenti di IA trattano le regole dell'autore
 -------------------------------------------------------
