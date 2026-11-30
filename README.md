@@ -11,11 +11,11 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
 
-> **Read this first: [`IMPORTANT.md`](IMPORTANT.md).** These are the author's unbreakable guidelines. In Portuguese: [`IMPORTANTE.md`](IMPORTANTE.md). In Italian: [`IMPORTANTE.it.md`](IMPORTANTE.it.md).
+> **Read this first: [`IMPORTANT.md`](/IMPORTANT.md).** These are the author's unbreakable guidelines. In Portuguese: [`IMPORTANT-PORTUGUESE.md`](/IMPORTANT-PORTUGUESE.md). In Italian: [`IMPORTANT-ITALIAN.md`](/IMPORTANT-ITALIAN.md).
 
 # Sena JG — the author's website (senajg.com)
 
-**English** · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md) · [Gaeilge](README.ga.md)
+**English** · [Português](/docs/pt/LEIAME.md) · [Italiano](/docs/it/LEGGIMI.md) · [Deutsch](/docs/de/LIESMICH.md) · [Français](/docs/fr/LISEZMOI.md) · [Español](/docs/es/LEEME.md) · [हिन्दी](/docs/hi/README-HINDI.md) · [Nederlands](/docs/nl/LEESMIJ.md) · [日本語](/docs/ja/お読みください.md) · [Polski](/docs/pl/CZYTAJTO.md) · [Svenska](/docs/sv/README-SWEDISH.md) · [Gaeilge](/docs/ga/README-IRISH.md)
 
 1. The English-language website of the author Sena JG, published at <https://senajg.com/>.
 2. The Portuguese-language website is at <https://senajg.com.br/>.
@@ -59,24 +59,24 @@ The four repositories, in the official order:
 
 ## Files
 
-1. **The guidelines:** `IMPORTANT.md` and `IMPORTANT.txt`, in English; `IMPORTANTE.md` and `IMPORTANTE.txt`, in Portuguese; `IMPORTANTE.it.md` and `IMPORTANTE.it.txt`, in Italian.
+1. **The guidelines:** `IMPORTANT.md`, `IMPORTANT.txt` and `IMPORTANT.html`, in English; `IMPORTANT-PORTUGUESE.md`, `IMPORTANT-PORTUGUESE.txt` and `IMPORTANT-PORTUGUESE.html`, in Portuguese; `IMPORTANT-ITALIAN.md`, `IMPORTANT-ITALIAN.txt` and `IMPORTANT-ITALIAN.html`, in Italian.
 2. **This readme:**
    1. `README.md`: in English, the canonical text for writing; every change starts here.
    2. `README.txt`: extracted from `README.md`.
-   3. `readme.html`: the canonical page for publication, listed in `sitemap.xml`.
+   3. `README.html`: the canonical page for publication, listed in `sitemap.xml`.
    4. The translations, one for each language of the countries where Amazon sells books published with KDP: Kindle eBooks, paperbacks or hardcovers (17 marketplaces). Each one has its `.md`, its `.txt` and its `.html`:
-      1. Portuguese: [`README.pt.md`](README.pt.md), [`README.pt.txt`](README.pt.txt) and [`readme.pt.html`](readme.pt.html);
-      2. Italian: [`README.it.md`](README.it.md), [`README.it.txt`](README.it.txt) and [`readme.it.html`](readme.it.html);
-      3. German: [`README.de.md`](README.de.md), [`README.de.txt`](README.de.txt) and [`readme.de.html`](readme.de.html);
-      4. French: [`README.fr.md`](README.fr.md), [`README.fr.txt`](README.fr.txt) and [`readme.fr.html`](readme.fr.html);
-      5. Spanish: [`README.es.md`](README.es.md), [`README.es.txt`](README.es.txt) and [`readme.es.html`](readme.es.html);
-      6. Hindi: [`README.hi.md`](README.hi.md), [`README.hi.txt`](README.hi.txt) and [`readme.hi.html`](readme.hi.html);
-      7. Dutch: [`README.nl.md`](README.nl.md), [`README.nl.txt`](README.nl.txt) and [`readme.nl.html`](readme.nl.html);
-      8. Japanese: [`README.ja.md`](README.ja.md), [`README.ja.txt`](README.ja.txt) and [`readme.ja.html`](readme.ja.html);
-      9. Polish: [`README.pl.md`](README.pl.md), [`README.pl.txt`](README.pl.txt) and [`readme.pl.html`](readme.pl.html);
-      10. Swedish: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) and [`readme.sv.html`](readme.sv.html);
-      11. Irish: [`README.ga.md`](README.ga.md), [`README.ga.txt`](README.ga.txt) and [`readme.ga.html`](readme.ga.html).
-   5. The names follow the market standard: `README.<language>.md`, with the BCP 47 language code, without the region.
+      1. Portuguese: [`docs/pt/LEIAME.md`](/docs/pt/LEIAME.md), [`LEIAME.txt`](/docs/pt/LEIAME.txt) and [`LEIAME.html`](/docs/pt/LEIAME.html); reading copy: `README-PORTUGUESE`;
+      2. Italian: [`docs/it/LEGGIMI.md`](/docs/it/LEGGIMI.md), [`LEGGIMI.txt`](/docs/it/LEGGIMI.txt) and [`LEGGIMI.html`](/docs/it/LEGGIMI.html); reading copy: `README-ITALIAN`;
+      3. German: [`docs/de/LIESMICH.md`](/docs/de/LIESMICH.md), [`LIESMICH.txt`](/docs/de/LIESMICH.txt) and [`LIESMICH.html`](/docs/de/LIESMICH.html); reading copy: `README-GERMAN`;
+      4. French: [`docs/fr/LISEZMOI.md`](/docs/fr/LISEZMOI.md), [`LISEZMOI.txt`](/docs/fr/LISEZMOI.txt) and [`LISEZMOI.html`](/docs/fr/LISEZMOI.html); reading copy: `README-FRENCH`;
+      5. Spanish: [`docs/es/LEEME.md`](/docs/es/LEEME.md), [`LEEME.txt`](/docs/es/LEEME.txt) and [`LEEME.html`](/docs/es/LEEME.html); reading copy: `README-SPANISH`;
+      6. Hindi: [`docs/hi/README-HINDI.md`](/docs/hi/README-HINDI.md), [`README-HINDI.txt`](/docs/hi/README-HINDI.txt) and [`README-HINDI.html`](/docs/hi/README-HINDI.html);
+      7. Dutch: [`docs/nl/LEESMIJ.md`](/docs/nl/LEESMIJ.md), [`LEESMIJ.txt`](/docs/nl/LEESMIJ.txt) and [`LEESMIJ.html`](/docs/nl/LEESMIJ.html); reading copy: `README-DUTCH`;
+      8. Japanese: [`docs/ja/お読みください.md`](/docs/ja/お読みください.md), [`お読みください.txt`](/docs/ja/お読みください.txt) and [`お読みください.html`](/docs/ja/お読みください.html); reading copy: `README-JAPANESE`;
+      9. Polish: [`docs/pl/CZYTAJTO.md`](/docs/pl/CZYTAJTO.md), [`CZYTAJTO.txt`](/docs/pl/CZYTAJTO.txt) and [`CZYTAJTO.html`](/docs/pl/CZYTAJTO.html); reading copy: `README-POLISH`;
+      10. Swedish: [`docs/sv/README-SWEDISH.md`](/docs/sv/README-SWEDISH.md), [`README-SWEDISH.txt`](/docs/sv/README-SWEDISH.txt) and [`README-SWEDISH.html`](/docs/sv/README-SWEDISH.html);
+      11. Irish: [`docs/ga/README-IRISH.md`](/docs/ga/README-IRISH.md), [`README-IRISH.txt`](/docs/ga/README-IRISH.txt) and [`README-IRISH.html`](/docs/ga/README-IRISH.html).
+   5. The names follow the market standard: `README` in capitals, with the extension of each format. Each translation is in `docs/<language>/`, with the name that the language gives to the readme; without one, `README-<LANGUAGE>`.
    6. Every file is in UTF-8, in every language.
 3. **The AI agent files,** with the instructions for the agents, all with the same text, pointing to the private repository: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`.
 4. `CNAME`: the custom domain (`senajg.com`).
@@ -93,4 +93,4 @@ The four repositories, in the official order:
     3. the photos of the city mirror on the Kindle buttons: `mirror-city.webp` and `mirror-eagle.webp`;
     4. the background of the Reality pages: `fundo-bolhas.js` (the rotating bubble-universe images, `universo-bolha-1.webp` to `universo-bolha-4.webp`) and `cubos-metal.webp` (the metal cubes).
 
-**English** · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md) · [Gaeilge](README.ga.md)
+**English** · [Português](/docs/pt/LEIAME.md) · [Italiano](/docs/it/LEGGIMI.md) · [Deutsch](/docs/de/LIESMICH.md) · [Français](/docs/fr/LISEZMOI.md) · [Español](/docs/es/LEEME.md) · [हिन्दी](/docs/hi/README-HINDI.md) · [Nederlands](/docs/nl/LEESMIJ.md) · [日本語](/docs/ja/お読みください.md) · [Polski](/docs/pl/CZYTAJTO.md) · [Svenska](/docs/sv/README-SWEDISH.md) · [Gaeilge](/docs/ga/README-IRISH.md)
