@@ -33,7 +33,7 @@ Sena JG は、現役のプロフェッショナルな情報技術アナリスト
 
 ## バージョン
 
-1. 現在のバージョン：**v4.3.1**（SenaJG-rev.81）、2026年11月26日。
+1. 現在のバージョン：**v4.4.0**（SenaJG-rev.85）、2026年12月2日。
 2. このウェブサイトの最初のバージョンは v4.0.0（SenaJG-rev.58）、2026年10月30日です。英語のウェブサイトのための国際ドメイン、senajg.com を使い始めました。
 3. 各バージョンには、このリポジトリに Release のページがあり、変更点の概要が載っています：<https://github.com/avisnet-ship-it/senajg.com/releases>。
 4. バージョンの手順（タグ、ブランチ、Release）は、プロジェクトの非公開リポジトリ `avisnet-ship-it/privado` の `VERSIONING.md` にあります。
