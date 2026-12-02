@@ -5,6 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found — Sena JG</title>
   <meta name="robots" content="noindex">
+  <script>
+    // Os endereços antigos continuam abrindo: cada um leva ao novo. O GitHub Pages diferencia as maiúsculas das
+    // minúsculas e não tem redirecionamento no servidor (rev.83). Cada par: o endereço antigo e o novo.
+    var ANTIGOS = [
+      ["/readme.html", "/README.html"],
+      ["/readme.pt.html", "/docs/pt/LEIAME.html"],
+      ["/readme.it.html", "/docs/it/LEGGIMI.html"],
+      ["/readme.de.html", "/docs/de/LIESMICH.html"],
+      ["/readme.fr.html", "/docs/fr/LISEZMOI.html"],
+      ["/readme.es.html", "/docs/es/LEEME.html"],
+      ["/readme.hi.html", "/docs/hi/README-HINDI.html"],
+      ["/readme.nl.html", "/docs/nl/LEESMIJ.html"],
+      ["/readme.ja.html", "/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.html"],
+      ["/readme.pl.html", "/docs/pl/CZYTAJTO.html"],
+      ["/readme.sv.html", "/docs/sv/README-SWEDISH.html"],
+      ["/readme.ga.html", "/docs/ga/README-IRISH.html"],
+      ["/IMPORTANTE.md", "/IMPORTANT-PORTUGUESE.md"],
+      ["/IMPORTANTE.txt", "/IMPORTANT-PORTUGUESE.txt"],
+      ["/IMPORTANTE.it.md", "/IMPORTANT-ITALIAN.md"],
+      ["/IMPORTANTE.it.txt", "/IMPORTANT-ITALIAN.txt"],
+      ["/README.pt.md", "/docs/pt/LEIAME.md"],
+      ["/README.pt.txt", "/docs/pt/LEIAME.txt"],
+      ["/README.it.md", "/docs/it/LEGGIMI.md"],
+      ["/README.it.txt", "/docs/it/LEGGIMI.txt"],
+      ["/README.de.md", "/docs/de/LIESMICH.md"],
+      ["/README.de.txt", "/docs/de/LIESMICH.txt"],
+      ["/README.fr.md", "/docs/fr/LISEZMOI.md"],
+      ["/README.fr.txt", "/docs/fr/LISEZMOI.txt"],
+      ["/README.es.md", "/docs/es/LEEME.md"],
+      ["/README.es.txt", "/docs/es/LEEME.txt"],
+      ["/README.hi.md", "/docs/hi/README-HINDI.md"],
+      ["/README.hi.txt", "/docs/hi/README-HINDI.txt"],
+      ["/README.nl.md", "/docs/nl/LEESMIJ.md"],
+      ["/README.nl.txt", "/docs/nl/LEESMIJ.txt"],
+      ["/README.ja.md", "/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.md"],
+      ["/README.ja.txt", "/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.txt"],
+      ["/README.pl.md", "/docs/pl/CZYTAJTO.md"],
+      ["/README.pl.txt", "/docs/pl/CZYTAJTO.txt"],
+      ["/README.sv.md", "/docs/sv/README-SWEDISH.md"],
+      ["/README.sv.txt", "/docs/sv/README-SWEDISH.txt"],
+      ["/README.ga.md", "/docs/ga/README-IRISH.md"],
+      ["/README.ga.txt", "/docs/ga/README-IRISH.txt"]
+    ];
+    for (var i = 0; i < ANTIGOS.length; i++) {
+      if (location.pathname === ANTIGOS[i][0]) { location.replace(ANTIGOS[i][1] + location.search + location.hash); break; }
+    }
+  </script>
   <meta name="theme-color" content="#06061a">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/assets/icone-48.png" sizes="48x48" type="image/png">
