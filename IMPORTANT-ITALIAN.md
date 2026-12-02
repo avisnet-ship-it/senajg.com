@@ -116,6 +116,7 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
       4. queste linee guida hanno anche l'`.html`, che può essere indicizzato; su senajg.com, quella principale è `IMPORTANT.md`, e le traduzioni sono `IMPORTANT-<LINGUA>.md`, nella radice;
       5. i tag hreflang collegano solo pagine dello stesso sito.
       6. i file degli agenti di IA sono solo in inglese, con l'intestazione in inglese; ognuno ha uno specchio in portoghese, con la traduzione esatta: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
+   9. Aggiornamento del 02/12/2026 (decisione dell'autore): nessun indirizzo pubblicato scompare. Quando una pagina o un file pubblicato cambia nome o esce, la pagina 404 del sito porta l'indirizzo vecchio a quello nuovo, con la ricerca e il frammento; il `tools/confere_enderecos.js` del repository privato lo controlla a ogni modifica.
 5. **Le copie:**
    1. Sono sempre aggiornate.
    2. Dove una copia è già identica, non si scrive nulla e non cambia nulla.
