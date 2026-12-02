@@ -33,7 +33,7 @@ De fyra repositorierna, i den officiella ordningen:
 
 ## Version
 
-1. Aktuell version: **v4.4.0** (SenaJG-rev.85), från 2026-12-02.
+1. Aktuell version: **v4.5.0** (SenaJG-rev.86), från 2026-12-02.
 2. Den första versionen av den här webbplatsen var v4.0.0 (SenaJG-rev.58), från 2026-10-30: den internationella domänen, senajg.com, för webbplatsen på engelska.
 3. Varje version har en Release-sida i det här repositoriet, med en sammanfattning av vad som ändrades: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Versionsprocessen (taggar, grenar och Releases) finns i `VERSIONING.md`, i projektets privata repositorium, `avisnet-ship-it/privado`.
