@@ -14,7 +14,7 @@ Read this first: IMPORTANT.md (/IMPORTANT.md). These are the author's unbreakabl
 Sena JG — the author's website (senajg.com)
 ===========================================
 
-English · Português (/docs/pt/LEIAME.md) · Italiano (/docs/it/LEGGIMI.md) · Deutsch (/docs/de/LIESMICH.md) · Français (/docs/fr/LISEZMOI.md) · Español (/docs/es/LEEME.md) · हिन्दी (/docs/hi/README-HINDI.md) · Nederlands (/docs/nl/LEESMIJ.md) · 日本語 (/docs/ja/お読みください.md) · Polski (/docs/pl/CZYTAJTO.md) · Svenska (/docs/sv/README-SWEDISH.md) · Gaeilge (/docs/ga/README-IRISH.md)
+English · Português (/translations/pt-BR/README.md) · Italiano (/translations/it/README.md) · Deutsch (/translations/de/README.md) · Français (/translations/fr/README.md) · Español (/translations/es/README.md) · हिन्दी (/translations/hi/README.md) · Nederlands (/translations/nl/README.md) · 日本語 (/translations/ja/README.md) · Polski (/translations/pl/README.md) · Svenska (/translations/sv/README.md) · Gaeilge (/translations/ga/README.md)
 
 1. The English-language website of the author Sena JG, published at <https://senajg.com/>.
 2. The Portuguese-language website is at <https://senajg.com.br/>.
@@ -67,32 +67,33 @@ Files
    2. README.txt: extracted from README.md.
    3. README.html: the canonical page for publication, listed in sitemap.xml.
    4. The translations, one for each language of the countries where Amazon sells books published with KDP: Kindle eBooks, paperbacks or hardcovers (17 marketplaces). Each one has its .md, its .txt and its .html:
-      1. Portuguese: docs/pt/LEIAME.md (/docs/pt/LEIAME.md), LEIAME.txt (/docs/pt/LEIAME.txt) and LEIAME.html (/docs/pt/LEIAME.html); reading copy: README-PORTUGUESE;
-      2. Italian: docs/it/LEGGIMI.md (/docs/it/LEGGIMI.md), LEGGIMI.txt (/docs/it/LEGGIMI.txt) and LEGGIMI.html (/docs/it/LEGGIMI.html); reading copy: README-ITALIAN;
-      3. German: docs/de/LIESMICH.md (/docs/de/LIESMICH.md), LIESMICH.txt (/docs/de/LIESMICH.txt) and LIESMICH.html (/docs/de/LIESMICH.html); reading copy: README-GERMAN;
-      4. French: docs/fr/LISEZMOI.md (/docs/fr/LISEZMOI.md), LISEZMOI.txt (/docs/fr/LISEZMOI.txt) and LISEZMOI.html (/docs/fr/LISEZMOI.html); reading copy: README-FRENCH;
-      5. Spanish: docs/es/LEEME.md (/docs/es/LEEME.md), LEEME.txt (/docs/es/LEEME.txt) and LEEME.html (/docs/es/LEEME.html); reading copy: README-SPANISH;
-      6. Hindi: docs/hi/README-HINDI.md (/docs/hi/README-HINDI.md), README-HINDI.txt (/docs/hi/README-HINDI.txt) and README-HINDI.html (/docs/hi/README-HINDI.html);
-      7. Dutch: docs/nl/LEESMIJ.md (/docs/nl/LEESMIJ.md), LEESMIJ.txt (/docs/nl/LEESMIJ.txt) and LEESMIJ.html (/docs/nl/LEESMIJ.html); reading copy: README-DUTCH;
-      8. Japanese: docs/ja/お読みください.md (/docs/ja/お読みください.md), お読みください.txt (/docs/ja/お読みください.txt) and お読みください.html (/docs/ja/お読みください.html); reading copy: README-JAPANESE;
-      9. Polish: docs/pl/CZYTAJTO.md (/docs/pl/CZYTAJTO.md), CZYTAJTO.txt (/docs/pl/CZYTAJTO.txt) and CZYTAJTO.html (/docs/pl/CZYTAJTO.html); reading copy: README-POLISH;
-      10. Swedish: docs/sv/README-SWEDISH.md (/docs/sv/README-SWEDISH.md), README-SWEDISH.txt (/docs/sv/README-SWEDISH.txt) and README-SWEDISH.html (/docs/sv/README-SWEDISH.html);
-      11. Irish: docs/ga/README-IRISH.md (/docs/ga/README-IRISH.md), README-IRISH.txt (/docs/ga/README-IRISH.txt) and README-IRISH.html (/docs/ga/README-IRISH.html).
-   5. The names follow the market standard: README in capitals, with the extension of each format. Each translation is in docs/<language>/, with the name that the language gives to the readme; without one, README-<LANGUAGE>.
+      1. Portuguese: translations/pt-BR/README.md (/translations/pt-BR/README.md), README.txt (/translations/pt-BR/README.txt) and README.html (/translations/pt-BR/README.html); reading copy: README-PORTUGUESE.md (/README-PORTUGUESE.md);
+      2. Italian: translations/it/README.md (/translations/it/README.md), README.txt (/translations/it/README.txt) and README.html (/translations/it/README.html); reading copy: README-ITALIAN.md (/README-ITALIAN.md);
+      3. German: translations/de/README.md (/translations/de/README.md), README.txt (/translations/de/README.txt) and README.html (/translations/de/README.html); reading copy: README-GERMAN.md (/README-GERMAN.md);
+      4. French: translations/fr/README.md (/translations/fr/README.md), README.txt (/translations/fr/README.txt) and README.html (/translations/fr/README.html); reading copy: README-FRENCH.md (/README-FRENCH.md);
+      5. Spanish: translations/es/README.md (/translations/es/README.md), README.txt (/translations/es/README.txt) and README.html (/translations/es/README.html); reading copy: README-SPANISH.md (/README-SPANISH.md);
+      6. Hindi: translations/hi/README.md (/translations/hi/README.md), README.txt (/translations/hi/README.txt) and README.html (/translations/hi/README.html); reading copy: README-HINDI.md (/README-HINDI.md);
+      7. Dutch: translations/nl/README.md (/translations/nl/README.md), README.txt (/translations/nl/README.txt) and README.html (/translations/nl/README.html); reading copy: README-DUTCH.md (/README-DUTCH.md);
+      8. Japanese: translations/ja/README.md (/translations/ja/README.md), README.txt (/translations/ja/README.txt) and README.html (/translations/ja/README.html); reading copy: README-JAPANESE.md (/README-JAPANESE.md);
+      9. Polish: translations/pl/README.md (/translations/pl/README.md), README.txt (/translations/pl/README.txt) and README.html (/translations/pl/README.html); reading copy: README-POLISH.md (/README-POLISH.md);
+      10. Swedish: translations/sv/README.md (/translations/sv/README.md), README.txt (/translations/sv/README.txt) and README.html (/translations/sv/README.html); reading copy: README-SWEDISH.md (/README-SWEDISH.md);
+      11. Irish: translations/ga/README.md (/translations/ga/README.md), README.txt (/translations/ga/README.txt) and README.html (/translations/ga/README.html); reading copy: README-IRISH.md (/README-IRISH.md).
+   5. The names follow the market standard: README in capitals, with the extension of each format, also in the translations. Each translation is in translations/<code>/, as in the market standard, and its README.html is the canonical page of that language. At the root, README-<LANGUAGE> is a mere copy of each translation, and its page points to the translation's page in the canonical.
    6. Every file is in UTF-8, in every language.
-3. The AI agent files, with the instructions for the agents, all with the same text, pointing to the private repository: AGENTS.md, CLAUDE.md, GEMINI.md and .github/copilot-instructions.md.
-4. CNAME: the custom domain (senajg.com).
-5. .nojekyll: publishes the files exactly as they are.
-6. .gitattributes: Git rules for the files (line endings, and images as binary).
-7. robots.txt: the only one that search engines read on the domain; it points to the sitemap.
-8. sitemap.xml: a single map with all the pages of the website and, since rev.82, the readme pages.
-9. 404.html: the error page, with a button to the home page.
-10. favicon.ico: the browser tab icon (blue mandala, 16, 32 and 48 px).
-11. apple-touch-icon.png: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
-12. assets/: the covers on the cards and the icons of the main pages, and also:
+3. The AI agent files, with the instructions for the agents, pointing to the private repository, each one with its .txt and its .html: AGENTS.md, the main one, and its identical copies CLAUDE.md, GEMINI.md and .github/copilot-instructions.md; the continuation, AGENTS.continuation.md; and the mirrors in Portuguese, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md and AGENTS-PORTUGUESE.continuation.md.
+4. The author's profile: PROFILE.md, PROFILE.txt and PROFILE.html, in English; each translation in translations/<code>/PROFILE.md, with the .txt and the .html, the canonical page of the language; at the root, PROFILE-<LANGUAGE> is a mere copy of each translation.
+5. CNAME: the custom domain (senajg.com).
+6. .nojekyll: publishes the files exactly as they are.
+7. .gitattributes: Git rules for the files (line endings, and images as binary).
+8. robots.txt: the only one that search engines read on the domain; it points to the sitemap.
+9. sitemap.xml: a single map with all the pages of the website and, since rev.82, the readme pages.
+10. 404.html: the error page, with a button to the home page.
+11. favicon.ico: the browser tab icon (blue mandala, 16, 32 and 48 px).
+12. apple-touch-icon.png: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
+13. assets/: the covers on the cards and the icons of the main pages, and also:
     1. aco-escovado.js: the spinning metal buttons;
     2. seta-voltar.js: the spinning arrow of the Back button;
     3. the photos of the city mirror on the Kindle buttons: mirror-city.webp and mirror-eagle.webp;
     4. the background of the Reality pages: fundo-bolhas.js (the rotating bubble-universe images, universo-bolha-1.webp to universo-bolha-4.webp) and cubos-metal.webp (the metal cubes).
 
-English · Português (/docs/pt/LEIAME.md) · Italiano (/docs/it/LEGGIMI.md) · Deutsch (/docs/de/LIESMICH.md) · Français (/docs/fr/LISEZMOI.md) · Español (/docs/es/LEEME.md) · हिन्दी (/docs/hi/README-HINDI.md) · Nederlands (/docs/nl/LEESMIJ.md) · 日本語 (/docs/ja/お読みください.md) · Polski (/docs/pl/CZYTAJTO.md) · Svenska (/docs/sv/README-SWEDISH.md) · Gaeilge (/docs/ga/README-IRISH.md)
+English · Português (/translations/pt-BR/README.md) · Italiano (/translations/it/README.md) · Deutsch (/translations/de/README.md) · Français (/translations/fr/README.md) · Español (/translations/es/README.md) · हिन्दी (/translations/hi/README.md) · Nederlands (/translations/nl/README.md) · 日本語 (/translations/ja/README.md) · Polski (/translations/pl/README.md) · Svenska (/translations/sv/README.md) · Gaeilge (/translations/ga/README.md)
