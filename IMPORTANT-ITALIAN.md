@@ -80,6 +80,7 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
    2. `CLAUDE.md`: letto da Claude Code;
    3. `GEMINI.md`: letto da Gemini CLI;
    4. `.github/copilot-instructions.md`: letto da GitHub Copilot, in questa cartella, con questo nome e con queste lettere, maiuscole e minuscole.
+   5. **Aggiornamento del 01/12/2026 (decisione dell'autore):** ciascuno di questi file resta sotto i 32 KiB, perché Codex legge al massimo 32 KiB dei file di istruzioni e taglia il resto senza alcun avviso. Ciò che non ci sta va, in ordine di importanza e parola per parola, in `AGENTS.continuation.md`, nella radice del repository, che i quattro file citano; Claude Code e Gemini CLI lo caricano con l'import `@./AGENTS.continuation.md`, nella loro ultima riga. Ogni file ha il suo specchio in portoghese, con la traduzione esatta (`<NOME>-PORTUGUESE.md` e `AGENTS-PORTUGUESE.continuation.md`), e il suo `.html` e il suo `.txt`.
 3. **Il leggimi, i file per le persone:**
    1. `README.md`: in inglese.
       1. È il testo canonico di redazione: ogni modifica comincia da qui.
