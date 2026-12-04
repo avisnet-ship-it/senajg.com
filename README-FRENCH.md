@@ -33,7 +33,7 @@ Les quatre dépôts, dans l'ordre officiel :
 
 ## Version
 
-1. Version actuelle : **v4.6.0** (SenaJG-rev.93), du 04/12/2026.
+1. Version actuelle : **v4.6.1** (SenaJG-rev.102), du 04/12/2026.
 2. La première version de ce site a été la v4.0.0 (SenaJG-rev.58), du 30/10/2026 : le domaine international, senajg.com, pour le site en anglais.
 3. Chaque version a une page de Release dans ce dépôt, avec le résumé de ce qui a changé : <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Le processus de version (tags, branches et Releases) se trouve dans `VERSIONING.md`, dans le dépôt privé du projet, `avisnet-ship-it/privado`.

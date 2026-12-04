@@ -33,7 +33,7 @@ Ord | Ainm | Suíomh | Ainm oifigiúil ar GitHub | Cad é
 Leagan
 ------
 
-1. An leagan reatha: v4.6.0 (SenaJG-rev.93), ón 04/12/2026.
+1. An leagan reatha: v4.6.1 (SenaJG-rev.102), ón 04/12/2026.
 2. Ba é v4.0.0 (SenaJG-rev.58), ón 30/10/2026, an chéad leagan den suíomh seo: an fearann idirnáisiúnta, senajg.com, don suíomh i mBéarla.
 3. Tá leathanach Release ag gach leagan sa stór seo, le hachoimre ar ar athraigh: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Tá próiseas na leaganacha (clibeanna, brainsí agus Releases) sa chomhad VERSIONING.md, i stór príobháideach an tionscadail, avisnet-ship-it/privado.
