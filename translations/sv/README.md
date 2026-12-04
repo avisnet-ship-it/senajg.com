@@ -33,7 +33,7 @@ De fyra repositorierna, i den officiella ordningen:
 
 ## Version
 
-1. Aktuell version: **v4.5.3** (SenaJG-rev.91), från 2026-12-04.
+1. Aktuell version: **v4.6.0** (SenaJG-rev.93), från 2026-12-04.
 2. Den första versionen av den här webbplatsen var v4.0.0 (SenaJG-rev.58), från 2026-10-30: den internationella domänen, senajg.com, för webbplatsen på engelska.
 3. Varje version har en Release-sida i det här repositoriet, med en sammanfattning av vad som ändrades: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Versionsprocessen (taggar, grenar och Releases) finns i `VERSIONING.md`, i projektets privata repositorium, `avisnet-ship-it/privado`.
@@ -46,7 +46,7 @@ De fyra repositorierna, i den officiella ordningen:
 | `/` | Författarens sida: humanistiska böcker. |
 | `/everyday/` | Böcker om ekonomi och vardagsliv. |
 | `/<mapp>/` — de 6 böckerna (lista nedan) | **Mappar i det här repositoriet.** |
-| `/come-funziona-la-realta/` | How does The Reality work? på italienska (sedan rev.67): samma sida, på italienska, som leder till den engelska utgåvan på amazon.it. |
+| `/come-la-realta-funziona/` | How does The Reality work? på italienska (sedan rev.67): samma sida, på italienska, som leder till den engelska utgåvan på amazon.it. |
 
 ## De 6 böckerna (mapp = adress)
 

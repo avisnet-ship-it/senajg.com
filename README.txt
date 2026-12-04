@@ -33,7 +33,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v4.5.3 (SenaJG-rev.91), of 2026-12-04.
+1. Current version: v4.6.0 (SenaJG-rev.93), of 2026-12-04.
 2. The first version of this website was v4.0.0 (SenaJG-rev.58), of 2026-10-30: the international domain, senajg.com, for the website in English.
 3. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
@@ -46,7 +46,7 @@ Address | What it is
 / | The author's page: humanist books.
 /everyday/ | Books on finance and everyday life.
 /<folder>/ — the 6 books (list below) | Folders of this repository.
-/come-funziona-la-realta/ | How does The Reality work? in Italian (since rev.67): the same page, in Italian, leading to the English edition on amazon.it.
+/come-la-realta-funziona/ | How does The Reality work? in Italian (since rev.67): the same page, in Italian, leading to the English edition on amazon.it.
 
 The 6 books (folder = address)
 ------------------------------

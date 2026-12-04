@@ -33,7 +33,7 @@ Volgorde | Naam | Website | Officiële naam op GitHub | Wat het is
 Versie
 ------
 
-1. Huidige versie: v4.5.3 (SenaJG-rev.91), van 04-12-2026.
+1. Huidige versie: v4.6.0 (SenaJG-rev.93), van 04-12-2026.
 2. De eerste versie van deze website was v4.0.0 (SenaJG-rev.58), van 30-10-2026: het internationale domein, senajg.com, voor de website in het Engels.
 3. Elke versie heeft een Release-pagina in deze repository, met een samenvatting van wat er is veranderd: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Het versieproces (tags, branches en Releases) staat in VERSIONING.md, in de privérepository van het project, avisnet-ship-it/privado.
@@ -46,7 +46,7 @@ Adres | Wat het is
 / | De pagina van de auteur: humanistische boeken.
 /everyday/ | Boeken over financiën en het dagelijks leven.
 /<map>/ — de 6 boeken (lijst hieronder) | Mappen van deze repository.
-/come-funziona-la-realta/ | How does The Reality work? in het Italiaans (sinds rev.67): dezelfde pagina, in het Italiaans, die naar de Engelse editie op amazon.it leidt.
+/come-la-realta-funziona/ | How does The Reality work? in het Italiaans (sinds rev.67): dezelfde pagina, in het Italiaans, die naar de Engelse editie op amazon.it leidt.
 
 De 6 boeken (map = adres)
 -------------------------

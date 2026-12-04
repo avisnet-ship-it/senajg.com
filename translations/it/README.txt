@@ -33,7 +33,7 @@ Ordine | Nome | Sito | Nome ufficiale su GitHub | Che cos'è
 Versione
 --------
 
-1. Versione attuale: v4.5.3 (SenaJG-rev.91), del 04/12/2026.
+1. Versione attuale: v4.6.0 (SenaJG-rev.93), del 04/12/2026.
 2. La prima versione di questo sito è stata la v4.0.0 (SenaJG-rev.58), del 30/10/2026: il dominio internazionale, senajg.com, per il sito in inglese.
 3. Ogni versione ha una pagina di Release in questo repository, con il riassunto di ciò che è cambiato: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Il processo di versione (tag, branch e Release) è nel file VERSIONING.md del repository privato del progetto, avisnet-ship-it/privado.
@@ -46,7 +46,7 @@ Indirizzo | Che cos'è
 / | La pagina dell'autore: opere umanistiche.
 /everyday/ | Libri di finanza e di vita quotidiana.
 /<cartella>/ — i 6 libri (elenco sotto) | Cartelle di questo repository.
-/come-funziona-la-realta/ | How does The Reality work? in italiano (dalla rev.67): la stessa pagina, in italiano, che porta all'edizione inglese su amazon.it.
+/come-la-realta-funziona/ | How does The Reality work? in italiano (dalla rev.67): la stessa pagina, in italiano, che porta all'edizione inglese su amazon.it.
 
 I 6 libri (cartella = indirizzo)
 --------------------------------

@@ -33,7 +33,7 @@ Sena JG は、現役のプロフェッショナルな情報技術アナリスト
 
 ## バージョン
 
-1. 現在のバージョン：**v4.5.3**（SenaJG-rev.91）、2026年12月4日。
+1. 現在のバージョン：**v4.6.0**（SenaJG-rev.93）、2026年12月4日。
 2. このウェブサイトの最初のバージョンは v4.0.0（SenaJG-rev.58）、2026年10月30日です。英語のウェブサイトのための国際ドメイン、senajg.com を使い始めました。
 3. 各バージョンには、このリポジトリに Release のページがあり、変更点の概要が載っています：<https://github.com/avisnet-ship-it/senajg.com/releases>。
 4. バージョンの手順（タグ、ブランチ、Release）は、プロジェクトの非公開リポジトリ `avisnet-ship-it/privado` の `VERSIONING.md` にあります。
@@ -46,7 +46,7 @@ Sena JG は、現役のプロフェッショナルな情報技術アナリスト
 | `/` | 著者のページ：人文書。 |
 | `/everyday/` | お金と日常生活の本。 |
 | `/<フォルダー>/` — 6冊の本（下のリスト） | **このリポジトリのフォルダー。** |
-| `/come-funziona-la-realta/` | How does The Reality work? のイタリア語版（rev.67 から）：同じページのイタリア語版で、amazon.it の英語版へ案内します。 |
+| `/come-la-realta-funziona/` | How does The Reality work? のイタリア語版（rev.67 から）：同じページのイタリア語版で、amazon.it の英語版へ案内します。 |
 
 ## 6冊の本（フォルダー = アドレス）
 

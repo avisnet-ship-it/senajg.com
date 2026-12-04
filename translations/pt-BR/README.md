@@ -33,7 +33,7 @@ Os quatro repositórios, na ordem oficial:
 
 ## Versão
 
-1. Versão atual: **v4.5.3** (SenaJG-rev.91), de 04/12/2026.
+1. Versão atual: **v4.6.0** (SenaJG-rev.93), de 04/12/2026.
 2. A primeira versão deste site foi a v4.0.0 (SenaJG-rev.58), de 30/10/2026: o domínio internacional, senajg.com, para o site em inglês.
 3. Cada versão tem uma página de Release neste repositório, com o resumo do que mudou: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. O processo de versão (tags, branches e Releases) está no `VERSIONING.md` do repositório privado do projeto, `avisnet-ship-it/privado`.
@@ -46,7 +46,7 @@ Os quatro repositórios, na ordem oficial:
 | `/` | Página do autor: obras humanistas. |
 | `/everyday/` | Livros de finanças e cotidiano. |
 | `/<pasta>/` — os 6 livros (lista abaixo) | **Pastas deste repositório.** |
-| `/come-funziona-la-realta/` | How does The Reality work? em italiano (desde a rev.67): a mesma página, em italiano, que leva à edição em inglês na amazon.it. |
+| `/come-la-realta-funziona/` | How does The Reality work? em italiano (desde a rev.67): a mesma página, em italiano, que leva à edição em inglês na amazon.it. |
 
 ## Os 6 livros (pasta = endereço)
 
