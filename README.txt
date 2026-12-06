@@ -33,7 +33,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v4.7.1 (SenaJG-rev.110), of 2026-12-05.
+1. Current version: v4.7.2 (SenaJG-rev.112), of 2026-12-06.
 2. The first version of this website was v4.0.0 (SenaJG-rev.58), of 2026-10-30: the international domain, senajg.com, for the website in English.
 3. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
