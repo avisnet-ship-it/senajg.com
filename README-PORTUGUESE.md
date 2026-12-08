@@ -33,7 +33,7 @@ Os quatro repositórios, na ordem oficial:
 
 ## Versão
 
-1. Versão atual: **v4.10.0** (SenaJG-rev.116), de 08/12/2026.
+1. Versão atual: **v4.11.0** (SenaJG-rev.119), de 08/12/2026.
 2. A primeira versão deste site foi a v4.0.0 (SenaJG-rev.58), de 30/10/2026: o domínio internacional, senajg.com, para o site em inglês.
 3. Cada versão tem uma página de Release neste repositório, com o resumo do que mudou: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. O processo de versão (tags, branches e Releases) está no `VERSIONING.md` do repositório privado do projeto, `avisnet-ship-it/privado`.
@@ -78,7 +78,7 @@ Os quatro repositórios, na ordem oficial:
       11. irlandês: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) e [`README.html`](/translations/ga/README.html); cópia de leitura: [`README-IRISH.md`](/README-IRISH.md).
    5. Os nomes seguem o padrão de mercado: `README` em maiúsculas, com a extensão de cada formato, também nas traduções. Cada tradução fica em `translations/<código>/`, como no padrão de mercado, e o `README.html` dela é a página canônica da língua. Na raiz, o `README-<LÍNGUA>` é uma mera cópia de cada tradução, e a página dele aponta, no canonical, para a da tradução.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
-3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
+3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md`, `CODEX.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
 4. **O perfil do autor:** `PROFILE.md`, `PROFILE.txt` e `PROFILE.html`, em inglês; cada tradução em `translations/<código>/PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua; na raiz, o `PROFILE-<LÍNGUA>` é uma mera cópia de cada tradução.
 5. `CNAME`: o domínio próprio (`senajg.com`).
 6. `.nojekyll`: publica os arquivos exatamente como estão.

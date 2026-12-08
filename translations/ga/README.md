@@ -33,7 +33,7 @@ Na ceithre stór, san ord oifigiúil:
 
 ## Leagan
 
-1. An leagan reatha: **v4.10.0** (SenaJG-rev.116), ón 08/12/2026.
+1. An leagan reatha: **v4.11.0** (SenaJG-rev.119), ón 08/12/2026.
 2. Ba é v4.0.0 (SenaJG-rev.58), ón 30/10/2026, an chéad leagan den suíomh seo: an fearann idirnáisiúnta, senajg.com, don suíomh i mBéarla.
 3. Tá leathanach Release ag gach leagan sa stór seo, le hachoimre ar ar athraigh: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Tá próiseas na leaganacha (clibeanna, brainsí agus Releases) sa chomhad `VERSIONING.md`, i stór príobháideach an tionscadail, `avisnet-ship-it/privado`.
@@ -78,7 +78,7 @@ Na ceithre stór, san ord oifigiúil:
       11. Gaeilge: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) agus [`README.html`](/translations/ga/README.html); cóip léitheoireachta: [`README-IRISH.md`](/README-IRISH.md).
    5. Leanann na hainmneacha caighdeán an mhargaidh: `README` i gceannlitreacha, le hiarmhír gach formáide, sna haistriúcháin freisin. Tá gach aistriúchán in `translations/<cód>/`, mar atá i gcaighdeán an mhargaidh, agus is é a `README.html` leathanach canónach na teanga. Sa fhréamh, níl i `README-<TEANGA>` ach cóip de gach aistriúchán, agus díríonn a leathanach, sa canonical, ar leathanach an aistriúcháin.
    6. Tá gach comhad in UTF-8, i ngach teanga.
-3. **Comhaid na ngníomhairí IS,** le treoracha do na gníomhairí, a threoraíonn chuig an stór príobháideach, gach ceann acu lena `.txt` agus lena `.html` féin: `AGENTS.md`, an príomhchomhad, agus a chóipeanna comhionanna `CLAUDE.md`, `GEMINI.md` agus `.github/copilot-instructions.md`; an leanúint, `AGENTS.continuation.md`; agus na scátháin i bPortaingéilis, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` agus `AGENTS-PORTUGUESE.continuation.md`.
+3. **Comhaid na ngníomhairí IS,** le treoracha do na gníomhairí, a threoraíonn chuig an stór príobháideach, gach ceann acu lena `.txt` agus lena `.html` féin: `AGENTS.md`, an príomhchomhad, agus a chóipeanna comhionanna `CLAUDE.md`, `GEMINI.md`, `CODEX.md` agus `.github/copilot-instructions.md`; an leanúint, `AGENTS.continuation.md`; agus na scátháin i bPortaingéilis, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` agus `AGENTS-PORTUGUESE.continuation.md`.
 4. **Próifíl an údair:** `PROFILE.md`, `PROFILE.txt` agus `PROFILE.html`, i mBéarla; gach aistriúchán in `translations/<cód>/PROFILE.md`, leis an `.txt` agus leis an `.html`, leathanach canónach na teanga; sa fhréamh, níl i `PROFILE-<TEANGA>` ach cóip de gach aistriúchán.
 5. `CNAME`: an fearann féin (`senajg.com`).
 6. `.nojekyll`: foilsíonn sé na comhaid díreach mar atá siad.

@@ -33,7 +33,7 @@ SenaJG のエコシステム
 バージョン
 -----
 
-1. 現在のバージョン：v4.10.0（SenaJG-rev.116）、2026年12月8日。
+1. 現在のバージョン：v4.11.0（SenaJG-rev.119）、2026年12月8日。
 2. このウェブサイトの最初のバージョンは v4.0.0（SenaJG-rev.58）、2026年10月30日です。英語のウェブサイトのための国際ドメイン、senajg.com を使い始めました。
 3. 各バージョンには、このリポジトリに Release のページがあり、変更点の概要が載っています：<https://github.com/avisnet-ship-it/senajg.com/releases>。
 4. バージョンの手順（タグ、ブランチ、Release）は、プロジェクトの非公開リポジトリ avisnet-ship-it/privado の VERSIONING.md にあります。
@@ -80,7 +80,7 @@ SenaJG のエコシステム
       11. アイルランド語：translations/ga/README.md (/translations/ga/README.md)、README.txt (/translations/ga/README.txt)、README.html (/translations/ga/README.html)；閲覧用コピー：README-IRISH.md (/README-IRISH.md)
    5. 名前は業界の標準に従います：README は大文字で、形式ごとの拡張子を付けます。翻訳でも同じです。各翻訳は業界の標準どおり translations/<コード>/ にあり、その README.html がその言語の正規ページです。ルートの README-<言語名> は各翻訳の単なるコピーで、そのページは canonical で翻訳のページを指します。
    6. すべてのファイルは、どの言語でも UTF-8 です。
-3. AI エージェント用のファイル： エージェントへの指示が書かれ、非公開リポジトリへ案内します。どれも .txt と .html があります：主ファイルの AGENTS.md と、その同一のコピーの CLAUDE.md、GEMINI.md、.github/copilot-instructions.md。続きの AGENTS.continuation.md。ポルトガル語のミラーの AGENTS-PORTUGUESE.md、CLAUDE-PORTUGUESE.md、GEMINI-PORTUGUESE.md、.github/copilot-instructions-portuguese.md、AGENTS-PORTUGUESE.continuation.md。
+3. AI エージェント用のファイル： エージェントへの指示が書かれ、非公開リポジトリへ案内します。どれも .txt と .html があります：主ファイルの AGENTS.md と、その同一のコピーの CLAUDE.md、GEMINI.md、CODEX.md、.github/copilot-instructions.md。続きの AGENTS.continuation.md。ポルトガル語のミラーの AGENTS-PORTUGUESE.md、CLAUDE-PORTUGUESE.md、GEMINI-PORTUGUESE.md、CODEX-PORTUGUESE.md、.github/copilot-instructions-portuguese.md、AGENTS-PORTUGUESE.continuation.md。
 4. 著者のプロフィール： 英語の PROFILE.md、PROFILE.txt、PROFILE.html。各翻訳は translations/<コード>/PROFILE.md にあり、.txt と、その言語の正規ページである .html が付きます。ルートの PROFILE-<言語名> は各翻訳の単なるコピーです。
 5. CNAME：独自ドメイン（senajg.com）。
 6. .nojekyll：ファイルをそのままの形で公開します。
