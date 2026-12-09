@@ -84,7 +84,7 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
    3. GEMINI.md: letto da Gemini CLI;
    4. .github/copilot-instructions.md: letto da GitHub Copilot, in questa cartella, con questo nome e con queste lettere, maiuscole e minuscole.
    5. Aggiornamento del 01/12/2026 (decisione dell'autore): ciascuno di questi file resta sotto i 32 KiB, perché Codex legge al massimo 32 KiB dei file di istruzioni e taglia il resto senza alcun avviso. Ciò che non ci sta va, in ordine di importanza e parola per parola, in AGENTS.continuation.md, nella radice del repository, che i quattro file citano; Claude Code e Gemini CLI lo caricano con l'import @./AGENTS.continuation.md, nella loro ultima riga. Ogni file ha il suo specchio in portoghese, con la traduzione esatta (<NOME>-PORTUGUESE.md e AGENTS-PORTUGUESE.continuation.md), e il suo .html e il suo .txt.
-   6. Aggiornamento del 08/12/2026 (decisione dell'autore): CODEX.md, con lo stesso testo, anche per Codex: "Vai ter o codex.md." ("Ci sarà il codex.md."). Codex stesso legge AGENTS.md.
+   6. Aggiornamento del 08/12/2026 (decisione dell'autore): non c'è CODEX.md. Codex legge AGENTS.md: "Codex reads AGENTS.md files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md). Una copia, CODEX.md, è esistita solo nella v4.11.0, per una decisione precedente dello stesso giorno; è uscita nella v4.12.0: "deixe que AGENTS.md já resolve a questão e não precisa do CODEX.md. Pode ser apagado então." ("lascia che AGENTS.md risolva già la questione; il CODEX.md non serve. Può essere cancellato, allora.")
 3. Il leggimi, i file per le persone:
    1. README.md: in inglese.
       1. È il testo canonico di redazione: ogni modifica comincia da qui.
@@ -119,7 +119,7 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
       3. su senajg.com.br, LEIAME è il testo principale, e README è il suo specchio in inglese;
       4. queste linee guida hanno anche l'.html, che può essere indicizzato; su senajg.com, quella principale è IMPORTANT.md, e le traduzioni sono IMPORTANT-<LINGUA>.md, nella radice;
       5. i tag hreflang collegano solo pagine dello stesso sito.
-      6. i file degli agenti di IA sono solo in inglese, con l'intestazione in inglese; ognuno ha uno specchio in portoghese, con la traduzione esatta: AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, CODEX-PORTUGUESE.md e .github/copilot-instructions-portuguese.md.
+      6. i file degli agenti di IA sono solo in inglese, con l'intestazione in inglese; ognuno ha uno specchio in portoghese, con la traduzione esatta: AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md e .github/copilot-instructions-portuguese.md.
    9. Aggiornamento del 02/12/2026 (decisione dell'autore): nessun indirizzo pubblicato scompare. Quando una pagina o un file pubblicato cambia nome o esce, la pagina 404 del sito porta l'indirizzo vecchio a quello nuovo, con la ricerca e il frammento; il tools/confere_enderecos.js del repository privato lo controlla a ogni modifica.
    10. Aggiornamento del 02/12/2026 (decisione dell'autore: "fica DEFINIDO ASSIM"): su senajg.com, ogni traduzione del leggimi e del profilo è in translations/<codice>/ (README.md e PROFILE.md, con il .txt e l'.html, la pagina canonica della lingua), come nello standard di mercato; nella radice, README-<LINGUA> e PROFILE-<LINGUA> sono semplici copie di ogni traduzione, e la cartella docs/ è uscita (i suoi indirizzi portano a quelli nuovi). Le pagine di metainformazione (il leggimi, il profilo, queste linee guida e le altre) si collegano (hreflang) solo alle loro traduzioni sullo stesso sito. Su senajg.com.br, LEIAME è il testo principale e README il suo specchio in inglese, collegati l'uno all'altro: GitHub riconosce solo il nome README come leggimi di una cartella (test del 02/12/2026); il profilo in portoghese è PORTFÓLIO-(PROFILE). Ogni leggimi descrive il sito e cita tutti i file degli agenti di IA.
 5. Le copie:
@@ -192,5 +192,5 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
 --------------------------------------------
 
 1. Si chiamano "IMPORTANTE: Linee guida inviolabili" (in inglese, "IMPORTANT: Unbreakable Guidelines"; in portoghese, "Importante: Diretrizes inquebráveis").
-2. Aprono AGENTS.md, CLAUDE.md, GEMINI.md, CODEX.md, .github/copilot-instructions.md e, nel repository privato, VERSIONING.md, e ovunque debbano stare.
+2. Aprono AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md e, nel repository privato, VERSIONING.md, e ovunque debbano stare.
 3. In quei file vengono prima in inglese e poi in portoghese del Brasile.

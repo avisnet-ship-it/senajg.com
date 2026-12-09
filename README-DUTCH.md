@@ -33,7 +33,7 @@ De vier repository's, in de officiële volgorde:
 
 ## Versie
 
-1. Huidige versie: **v4.11.0** (SenaJG-rev.119), van 08-12-2026.
+1. Huidige versie: **v4.12.0** (SenaJG-rev.120), van 08-12-2026.
 2. De eerste versie van deze website was v4.0.0 (SenaJG-rev.58), van 30-10-2026: het internationale domein, senajg.com, voor de website in het Engels.
 3. Elke versie heeft een Release-pagina in deze repository, met een samenvatting van wat er is veranderd: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Het versieproces (tags, branches en Releases) staat in `VERSIONING.md`, in de privérepository van het project, `avisnet-ship-it/privado`.
@@ -78,7 +78,7 @@ De vier repository's, in de officiële volgorde:
       11. Iers: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) en [`README.html`](/translations/ga/README.html); leesexemplaar: [`README-IRISH.md`](/README-IRISH.md).
    5. De namen volgen de marktstandaard: `README` in hoofdletters, met de extensie van elk formaat, ook in de vertalingen. Elke vertaling staat in `translations/<code>/`, zoals in de marktstandaard, en haar `README.html` is de canonieke pagina van de taal. In de hoofdmap is `README-<TAAL>` een gewone kopie van elke vertaling, en haar pagina verwijst in de canonical naar die van de vertaling.
    6. Alle bestanden zijn in UTF-8, in alle talen.
-3. **De bestanden voor AI-agents,** met de instructies voor de agents, die naar de privérepository leiden, elk met zijn `.txt` en zijn `.html`: `AGENTS.md`, het hoofdbestand, en zijn identieke kopieën `CLAUDE.md`, `GEMINI.md`, `CODEX.md` en `.github/copilot-instructions.md`; het vervolg, `AGENTS.continuation.md`; en de spiegels in het Portugees, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` en `AGENTS-PORTUGUESE.continuation.md`.
+3. **De bestanden voor AI-agents,** met de instructies voor de agents, die naar de privérepository leiden, elk met zijn `.txt` en zijn `.html`: `AGENTS.md`, het hoofdbestand, en zijn identieke kopieën `CLAUDE.md`, `GEMINI.md` en `.github/copilot-instructions.md`; het vervolg, `AGENTS.continuation.md`; en de spiegels in het Portugees, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` en `AGENTS-PORTUGUESE.continuation.md`.
 4. **Het profiel van de auteur:** `PROFILE.md`, `PROFILE.txt` en `PROFILE.html`, in het Engels; elke vertaling in `translations/<code>/PROFILE.md`, met de `.txt` en de `.html`, de canonieke pagina van de taal; in de hoofdmap is `PROFILE-<TAAL>` een gewone kopie van elke vertaling.
 5. `CNAME`: het eigen domein (`senajg.com`).
 6. `.nojekyll`: publiceert de bestanden precies zoals ze zijn.
