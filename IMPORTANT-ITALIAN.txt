@@ -194,3 +194,15 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
 1. Si chiamano "IMPORTANTE: Linee guida inviolabili" (in inglese, "IMPORTANT: Unbreakable Guidelines"; in portoghese, "Importante: Diretrizes inquebráveis").
 2. Aprono AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md e, nel repository privato, VERSIONING.md, e ovunque debbano stare.
 3. In quei file vengono prima in inglese e poi in portoghese del Brasile.
+
+11. Roadmap, goal e feature: cosa va in ciascuno
+------------------------------------------------
+
+1. La roadmap raccoglie gli obiettivi in generale: ogni voce è qualcosa che vogliamo fare o raggiungere (decisione dell'autore, 09/12/2026).
+2. Il goal è un obiettivo raggiunto ed è una grande impresa, come il gol nel calcio.
+3. Ogni obiettivo raggiunto diventa un goal, ma non tutte le voci della roadmap completate diventano un goal.
+   1. La voce piccola, una volta completata, è solo una voce della roadmap completata. L'esempio dell'autore: "Colocar um tracinho estético em cada página." ("Mettere un piccolo trattino estetico in ogni pagina."). Una volta fatto, "não é um goal, nem um grande goal" ("non è un goal, né un grande goal").
+   2. La voce che è una grande impresa, una volta completata, diventa allo stesso tempo un goal. L'esempio dell'autore: "multiplicar as minhas impressões por 10 de novo e aumentar meu número de conversões" ("moltiplicare di nuovo per 10 le mie impressioni e aumentare il mio numero di conversioni").
+4. Non tutti i goal hanno o hanno avuto una voce corrispondente nella roadmap.
+5. La stessa cosa può essere, allo stesso tempo, una voce della roadmap, un goal e una feature (funzionalità).
+6. Nel repository privato, gli obiettivi stanno in ROADMAP.md; i goal, in docs/GOALS.md, ciascuno con la sua scheda in docs/goals/; le funzionalità, in FEATURES.md. La spiegazione completa, con le parole dell'autore, apre ROADMAP.md e docs/GOALS.md.
