@@ -82,12 +82,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/about/" />
   </url>
   <url>
+    <loc>https://senajg.com/message/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/mensagem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://senajg.com/message/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://senajg.com/messaggio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/message/" />
+  </url>
+  <url>
     <loc>https://senajg.com/chi-sono/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/sobre/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://senajg.com/about/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://senajg.com/chi-sono/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/about/" />
+  </url>
+  <url>
+    <loc>https://senajg.com/messaggio/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/mensagem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://senajg.com/message/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://senajg.com/messaggio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/message/" />
   </url>
   <url>
     <loc>https://senajg.com/README.html</loc>
