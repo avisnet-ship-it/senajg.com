@@ -33,7 +33,7 @@ SenaJG のエコシステム
 バージョン
 -----
 
-1. 現在のバージョン：v5.2.1（SenaJG-rev.138）、2026年12月11日。
+1. 現在のバージョン：v5.2.2（SenaJG-rev.139）、2026年12月11日。
 2. このウェブサイトの最初のバージョンは v4.0.0（SenaJG-rev.58）、2026年10月30日です。英語のウェブサイトのための国際ドメイン、senajg.com を使い始めました。
 3. 各バージョンには、このリポジトリに Release のページがあり、変更点の概要が載っています：<https://github.com/avisnet-ship-it/senajg.com/releases>。
 4. バージョンの手順（タグ、ブランチ、Release）は、プロジェクトの非公開リポジトリ avisnet-ship-it/privado の VERSIONING.md にあります。
