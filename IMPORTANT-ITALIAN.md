@@ -1,12 +1,10 @@
 ```text
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 ```
 
 Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività, e Informatico per formazione, oltre che scrittore di Scienza, Filosofia e Arti; è stato un autore visionario, che ha descritto con decenni di anticipo molte cose scoperte, inventate o ipotizzate solo in seguito.
@@ -81,7 +79,7 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
    3. `GEMINI.md`: letto da Gemini CLI;
    4. `.github/copilot-instructions.md`: letto da GitHub Copilot, in questa cartella, con questo nome e con queste lettere, maiuscole e minuscole.
    5. **Aggiornamento del 01/12/2026 (decisione dell'autore):** ciascuno di questi file resta sotto i 32 KiB, perché Codex legge al massimo 32 KiB dei file di istruzioni e taglia il resto senza alcun avviso. Ciò che non ci sta va, in ordine di importanza e parola per parola, in `AGENTS.continuation.md`, nella radice del repository, che i quattro file citano; Claude Code e Gemini CLI lo caricano con l'import `@./AGENTS.continuation.md`, nella loro ultima riga. Ogni file ha il suo specchio in portoghese, con la traduzione esatta (`<NOME>-PORTUGUESE.md` e `AGENTS-PORTUGUESE.continuation.md`), e il suo `.html` e il suo `.txt`.
-   6. **Aggiornamento del 08/12/2026 (decisione dell'autore):** non c'è `CODEX.md`. Codex legge `AGENTS.md`: "Codex reads `AGENTS.md` files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md). Una copia, `CODEX.md`, è esistita solo nella v4.11.0, per una decisione precedente dello stesso giorno; è uscita nella v4.12.0: "deixe que AGENTS.md já resolve a questão e não precisa do CODEX.md. Pode ser apagado então." ("lascia che AGENTS.md risolva già la questione; il CODEX.md non serve. Può essere cancellato, allora.")
+   6. **Aggiornamento del 08/12/2026 (decisione dell'autore):** non c'è `CODEX.md`. Codex legge `AGENTS.md`: "Codex reads `AGENTS.md` files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 3. **Il leggimi, i file per le persone:**
    1. `README.md`: in inglese.
       1. È il testo canonico di redazione: ogni modifica comincia da qui.
@@ -130,12 +128,10 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
    ```text
    Developed-by: Sena JG <senajg@senajg.com>
 
-   (Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-   Developer of the world's first 3D CASE tool
-   (Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-   Desenvolvedor da primeira ferramenta CASE 3D do mundo
+   (Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+   (Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-   Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+   Co-developed-by: Anthropic Claude <noreply@anthropic.com>
    ```
 
 2. La descrizione dell'autore viene prima in inglese, completa. Subito sotto, viene in portoghese.
@@ -166,14 +162,11 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
    2. la fine di `docs/tech-stack.md` e di `docs/domains.md`, nel repository privato;
    3. le pagine "Sobre o autor", "About the author" e "Chi è l'autore".
 5. **Aggiornamento del 27/11/2026 (decisione dell'autore):** il testo del visionario può essere anche in tutti i repository: nel leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA.
-   1. Viene al livello 3, sotto la descrizione professionale dell'autore:
+   1. Viene al livello 2, sotto la descrizione professionale dell'autore:
       1. livello 1: i titoli di informatica, in inglese (l'intestazione);
-      2. livello 2: sviluppatore del primo strumento CASE 3D al mondo;
-      3. livello 3: il visionario.
-   2. Tutto questo è vero e dimostrabile.
-   3. I dati personali e di accesso non entrano mai in nessun repository, come vuole la buona pratica.
-   4. Il testo del visionario va per intero, senza riassunto, subito sotto l'intestazione: in ogni leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA (decisione dell'autore, 28/11/2026).
-   5. Nelle pagine Chi sono, arriva con evidenziazioni dorate, stellari e cosmiche, in sfumature di blu profondo, blu marino e azzurro cielo, e con il neon (direttiva dell'autore, 28/11/2026).
+      2. livello 2: il visionario.
+   2. Il testo del visionario va per intero, senza riassunto, subito sotto l'intestazione: in ogni leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA (decisione dell'autore, 28/11/2026).
+   3. Nelle pagine Chi sono, arriva con evidenziazioni dorate, stellari e cosmiche, in sfumature di blu profondo, blu marino e azzurro cielo, e con il neon (direttiva dell'autore, 28/11/2026).
 
 ## 9. Come gli agenti di IA trattano le regole dell'autore
 
@@ -194,8 +187,8 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
 1. La roadmap raccoglie gli obiettivi in generale: ogni voce è qualcosa che vogliamo fare o raggiungere (decisione dell'autore, 09/12/2026).
 2. Il goal è un obiettivo raggiunto ed è una grande impresa, come il gol nel calcio.
 3. Ogni obiettivo raggiunto diventa un goal, ma non tutte le voci della roadmap completate diventano un goal.
-   1. La voce piccola, una volta completata, è solo una voce della roadmap completata. L'esempio dell'autore: "Colocar um tracinho estético em cada página." ("Mettere un piccolo trattino estetico in ogni pagina."). Una volta fatto, "não é um goal, nem um grande goal" ("non è un goal, né un grande goal").
-   2. La voce che è una grande impresa, una volta completata, diventa allo stesso tempo un goal. L'esempio dell'autore: "multiplicar as minhas impressões por 10 de novo e aumentar meu número de conversões" ("moltiplicare di nuovo per 10 le mie impressioni e aumentare il mio numero di conversioni").
+   1. La voce piccola, una volta completata, è solo una voce della roadmap completata; non è un goal.
+   2. La voce che è una grande impresa, una volta completata, diventa allo stesso tempo un goal.
 4. Non tutti i goal hanno o hanno avuto una voce corrispondente nella roadmap.
 5. La stessa cosa può essere, allo stesso tempo, una voce della roadmap, un goal e una feature (funzionalità).
 6. Nel repository privato, gli obiettivi stanno in `ROADMAP.md`; i goal, in `docs/GOALS.md`, ciascuno con la sua scheda in `docs/goals/`; le funzionalità, in `FEATURES.md`. La spiegazione completa, con le parole dell'autore, apre `ROADMAP.md` e `docs/GOALS.md`.

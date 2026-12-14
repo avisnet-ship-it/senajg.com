@@ -1,12 +1,10 @@
 ```text
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 ```
 
 Sena JG jest zawodowym, czynnym analitykiem technologii informacyjnych i informatykiem z wykształcenia, a także pisarzem zajmującym się nauką, filozofią i sztuką oraz wizjonerskim autorem, który z wyprzedzeniem dziesięcioleci opisał wiele rzeczy, które dopiero później odkryto, wynaleziono lub sformułowano jako hipotezy.
@@ -33,7 +31,7 @@ Cztery repozytoria, w oficjalnej kolejności:
 
 ## Wersja
 
-1. Aktualna wersja: **v5.2.10** (SenaJG-rev.154), z 14.12.2026.
+1. Aktualna wersja: **v5.2.11** (SenaJG-rev.155), z 14.12.2026.
 2. Pierwszą wersją tej witryny była v4.0.0 (SenaJG-rev.58), z 30.10.2026: domena międzynarodowa, senajg.com, dla witryny w języku angielskim.
 3. Każda wersja ma w tym repozytorium stronę Release z podsumowaniem zmian: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Proces wersjonowania (tagi, gałęzie i Release) jest opisany w pliku `VERSIONING.md`, w prywatnym repozytorium projektu, `avisnet-ship-it/privado`.

@@ -1,12 +1,10 @@
 ```text
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 ```
 
 Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività, e Informatico per formazione, oltre che scrittore di Scienza, Filosofia e Arti; è stato un autore visionario, che ha descritto con decenni di anticipo molte cose scoperte, inventate o ipotizzate solo in seguito.

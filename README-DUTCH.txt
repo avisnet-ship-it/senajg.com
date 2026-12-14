@@ -1,11 +1,9 @@
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 
 Sena JG is een professionele, praktiserende analist in informatietechnologie en van opleiding informaticus, daarnaast schrijver over wetenschap, filosofie en kunst, en een visionaire auteur die decennia van tevoren veel beschreef wat pas later werd ontdekt, uitgevonden of vermoed.
 
@@ -33,7 +31,7 @@ Volgorde | Naam | Website | Officiële naam op GitHub | Wat het is
 Versie
 ------
 
-1. Huidige versie: v5.2.10 (SenaJG-rev.154), van 14-12-2026.
+1. Huidige versie: v5.2.11 (SenaJG-rev.155), van 14-12-2026.
 2. De eerste versie van deze website was v4.0.0 (SenaJG-rev.58), van 30-10-2026: het internationale domein, senajg.com, voor de website in het Engels.
 3. Elke versie heeft een Release-pagina in deze repository, met een samenvatting van wat er is veranderd: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Het versieproces (tags, branches en Releases) staat in VERSIONING.md, in de privérepository van het project, avisnet-ship-it/privado.
