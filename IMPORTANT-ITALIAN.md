@@ -118,7 +118,7 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
       5. i tag hreflang collegano solo pagine dello stesso sito.
       6. i file degli agenti di IA sono solo in inglese, con l'intestazione in inglese; ognuno ha uno specchio in portoghese, con la traduzione esatta: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
    9. Aggiornamento del 02/12/2026 (decisione dell'autore): nessun indirizzo pubblicato scompare. Quando una pagina o un file pubblicato cambia nome o esce, la pagina 404 del sito porta l'indirizzo vecchio a quello nuovo, con la ricerca e il frammento; il `tools/confere_enderecos.js` del repository privato lo controlla a ogni modifica.
-   10. Aggiornamento del 02/12/2026 (decisione dell'autore: "fica DEFINIDO ASSIM"): su senajg.com, ogni traduzione del leggimi e del profilo è in `translations/<codice>/` (`README.md` e `PROFILE.md`, con il `.txt` e l'`.html`, la pagina canonica della lingua), come nello standard di mercato; nella radice, `README-<LINGUA>` e `PROFILE-<LINGUA>` sono semplici copie di ogni traduzione, e la cartella `docs/` è uscita (i suoi indirizzi portano a quelli nuovi). Le pagine di metainformazione (il leggimi, il profilo, queste linee guida e le altre) si collegano (hreflang) solo alle loro traduzioni sullo stesso sito. Su senajg.com.br, `LEIAME` è il testo principale e `README` il suo specchio in inglese, collegati l'uno all'altro: GitHub riconosce solo il nome `README` come leggimi di una cartella (test del 02/12/2026); il profilo in portoghese è `PORTFÓLIO-(PROFILE)`. Ogni leggimi descrive il sito e cita tutti i file degli agenti di IA.
+   10. Aggiornamento del 02/12/2026 (decisione dell'autore): su senajg.com, ogni traduzione del leggimi e del profilo è in `translations/<codice>/` (`README.md` e `PROFILE.md`, con il `.txt` e l'`.html`, la pagina canonica della lingua), come nello standard di mercato; nella radice, `README-<LINGUA>` e `PROFILE-<LINGUA>` sono semplici copie di ogni traduzione, e la cartella `docs/` è uscita (i suoi indirizzi portano a quelli nuovi). Le pagine di metainformazione (il leggimi, il profilo, queste linee guida e le altre) si collegano (hreflang) solo alle loro traduzioni sullo stesso sito. Su senajg.com.br, `LEIAME` è il testo principale e `README` il suo specchio in inglese, collegati l'uno all'altro: GitHub riconosce solo il nome `README` come leggimi di una cartella (test del 02/12/2026); il profilo in portoghese è `PORTFÓLIO-(PROFILE)`. Ogni leggimi descrive il sito e cita tutti i file degli agenti di IA.
 5. **Le copie:**
    1. Sono sempre aggiornate.
    2. Dove una copia è già identica, non si scrive nulla e non cambia nulla.
@@ -161,17 +161,17 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
 1. È il testo che descrive l'autore come visionario: `ABOUT.md`, in inglese; `SOBRE.md`, in portoghese; `CHI-SONO.md`, in italiano.
 2. Solo questo testo parla dell'inventore e delle cose che l'autore ha enunciato prima che fossero scoperte o divulgate.
 3. Le credenziali informatiche dell'autore: Webmaster, Developer e Designer, professionista formato, che ha dedicato la vita a questo lavoro e può costruire portali per futuri clienti.
-4. Compare solo nei luoghi concordati:
+4. Dove si trova:
    1. `ABOUT.md`, `SOBRE.md` e `CHI-SONO.md`, nella radice del repository privato;
    2. la fine di `docs/tech-stack.md` e di `docs/domains.md`, nel repository privato;
-   3. le pagine "Sobre o autor", "About the author" e "Chi è l'autore", quando saranno pubblicate.
+   3. le pagine "Sobre o autor", "About the author" e "Chi è l'autore".
 5. **Aggiornamento del 27/11/2026 (decisione dell'autore):** il testo del visionario può essere anche in tutti i repository: nel leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA.
    1. Viene al livello 3, sotto la descrizione professionale dell'autore:
       1. livello 1: i titoli di informatica, in inglese (l'intestazione);
       2. livello 2: sviluppatore del primo strumento CASE 3D al mondo;
       3. livello 3: il visionario.
-   2. Tutto questo è vero e dimostrabile, e niente di questo compromette la sicurezza dell'autore.
-   3. Ciò che riguarda la sicurezza dell'autore non entra mai in nessun repository.
+   2. Tutto questo è vero e dimostrabile.
+   3. I dati personali e di accesso non entrano mai in nessun repository, come vuole la buona pratica.
    4. Il testo del visionario va per intero, senza riassunto, subito sotto l'intestazione: in ogni leggimi, in queste linee guida, nel profilo e nei file degli agenti di IA (decisione dell'autore, 28/11/2026).
    5. Nelle pagine Chi sono, arriva con evidenziazioni dorate, stellari e cosmiche, in sfumature di blu profondo, blu marino e azzurro cielo, e con il neon (direttiva dell'autore, 28/11/2026).
 
