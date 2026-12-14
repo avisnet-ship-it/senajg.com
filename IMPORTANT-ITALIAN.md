@@ -160,8 +160,8 @@ Sena JG è Analista di Tecnologia dell'Informazione, professionista in attività
 
 1. È il testo che descrive l'autore come visionario: `ABOUT.md`, in inglese; `SOBRE.md`, in portoghese; `CHI-SONO.md`, in italiano.
 2. Solo questo testo parla dell'inventore e delle cose che l'autore ha enunciato prima che fossero scoperte o divulgate.
-3. È vero, ma meno professionale. Toglie credibilità agli occhi di chi guarda le credenziali informatiche dell'autore: Webmaster, Developer e Designer, professionista formato, che ha dedicato la vita a questo lavoro e può costruire portali per futuri clienti.
-4. Per questo compare solo nei luoghi concordati:
+3. Le credenziali informatiche dell'autore: Webmaster, Developer e Designer, professionista formato, che ha dedicato la vita a questo lavoro e può costruire portali per futuri clienti.
+4. Compare solo nei luoghi concordati:
    1. `ABOUT.md`, `SOBRE.md` e `CHI-SONO.md`, nella radice del repository privato;
    2. la fine di `docs/tech-stack.md` e di `docs/domains.md`, nel repository privato;
    3. le pagine "Sobre o autor", "About the author" e "Chi è l'autore", quando saranno pubblicate.

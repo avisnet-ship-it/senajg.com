@@ -34,11 +34,10 @@ IT-Analyst (Informationstechnologie) in einem öffentlichen Bundesunternehmen, e
 2. Hat sein Leben dieser Arbeit gewidmet.
 3. Kann Webportale für künftige Kunden erstellen.
 
-## 4. Der visionäre Autor (nur für die vereinbarten Orte)
+## 4. Der visionäre Autor
 
 1. Sena JG ist Erfinder, Philosoph und visionärer Autor.
 2. Sieht Entdeckungen (sogar physikalische) und Erfindungen voraus, noch bevor sie geschehen.
 3. Hat Dinge ausgesprochen, bevor sie entdeckt oder bekannt gemacht wurden.
 4. Hat Jahrzehnte im Voraus vieles beschrieben, das erst später entdeckt, erfunden oder vermutet wurde.
 5. Schreibt über Wissenschaft, Philosophie und Kunst.
-6. Dieser Text ist wahr, aber weniger professionell. Deshalb steht er nur an den vereinbarten Orten, damit er die Glaubwürdigkeit bei denen nicht schmälert, die sich die IT-Qualifikationen ansehen.

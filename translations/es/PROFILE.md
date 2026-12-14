@@ -34,11 +34,10 @@ Analista de TI (Tecnologías de la Información) en una empresa pública federal
 2. Dedicó su vida a esto.
 3. Puede construir portales para futuros clientes.
 
-## 4. El autor visionario (solo para los lugares acordados)
+## 4. El autor visionario
 
 1. Sena JG es inventor, filósofo y autor visionario.
 2. Prevé descubrimientos (incluso físicos) e inventos, antes incluso de que sucedan.
 3. Enunció cosas antes de que fueran descubiertas o divulgadas.
 4. Describió, con décadas de antelación, mucho de lo que solo después fue descubierto, inventado o conjeturado.
 5. Escribe sobre Ciencia, Filosofía y Artes.
-6. Este texto es real, pero menos profesional. Por eso, queda solo en los lugares acordados, para no restar credibilidad ante quienes ven las credenciales de TI.
