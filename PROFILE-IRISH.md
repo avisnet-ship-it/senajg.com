@@ -34,11 +34,10 @@ Anailísí TF (teicneolaíocht faisnéise) i gcomhlacht poiblí cónaidhme, a ea
 2. Chaith sé a shaol leis an obair seo.
 3. Is féidir leis tairseacha gréasáin a thógáil do chliaint amach anseo.
 
-## 4. An t-údar físiúil (do na háiteanna comhaontaithe amháin)
+## 4. An t-údar físiúil
 
 1. Is aireagóir, fealsamh agus údar físiúil é Sena JG.
 2. Feiceann sé fionnachtana (fiú cinn fhisiciúla) agus aireagáin roimh ré, sula dtarlaíonn siad fiú.
 3. Dúirt sé rudaí sular aimsíodh nó sular foilsíodh iad.
 4. Rinne sé cur síos, na blianta fada roimh ré, ar mhórán rudaí nár aimsíodh, nár ceapadh nó nár tuaradh ach níos déanaí.
 5. Scríobhann sé faoin Eolaíocht, faoin bhFealsúnacht agus faoi na hEalaíona.
-6. Tá an téacs seo fíor, ach níos lú gairmiúil. Dá bhrí sin, ní bhíonn sé ach sna háiteanna comhaontaithe, ionas nach mbainfidh sé ó chreidiúnacht na ndaoine a fhéachann ar na cáilíochtaí TF.

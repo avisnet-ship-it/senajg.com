@@ -34,11 +34,10 @@ Analityk IT (technologii informacyjnych) w federalnym przedsiębiorstwie państw
 2. Poświęcił życie tej pracy.
 3. Może budować portale internetowe dla przyszłych klientów.
 
-## 4. Autor wizjoner (tylko w uzgodnionych miejscach)
+## 4. Autor wizjoner
 
 1. Sena JG jest wynalazcą, filozofem i autorem wizjonerem.
 2. Przewiduje odkrycia (nawet z dziedziny fizyki) i wynalazki, zanim jeszcze nastąpią.
 3. Formułował rzeczy, zanim zostały odkryte lub upublicznione.
 4. Opisał, z wyprzedzeniem dziesięcioleci, wiele z tego, co dopiero później zostało odkryte, wynalezione lub przypuszczone.
 5. Pisze o nauce, filozofii i sztuce.
-6. Ten tekst jest prawdziwy, ale mniej profesjonalny. Dlatego pozostaje tylko w uzgodnionych miejscach, aby nie odbierać wiarygodności w oczach tych, którzy patrzą na kwalifikacje IT.

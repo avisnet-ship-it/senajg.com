@@ -34,11 +34,10 @@ IT-analist (informatietechnologie) bij een federaal overheidsbedrijf, aangenomen
 2. Heeft zijn leven aan dit werk gewijd.
 3. Kan webportalen bouwen voor toekomstige klanten.
 
-## 4. De visionaire auteur (alleen voor de afgesproken plaatsen)
+## 4. De visionaire auteur
 
 1. Sena JG is uitvinder, filosoof en visionair auteur.
 2. Voorziet ontdekkingen (zelfs natuurkundige) en uitvindingen, nog voordat ze gebeuren.
 3. Heeft dingen uitgesproken voordat ze werden ontdekt of bekendgemaakt.
 4. Beschreef decennia van tevoren veel van wat pas later werd ontdekt, uitgevonden of vermoed.
 5. Schrijft over Wetenschap, Filosofie en Kunst.
-6. Deze tekst is waar, maar minder professioneel. Daarom staat hij alleen op de afgesproken plaatsen, zodat hij de geloofwaardigheid niet aantast bij wie naar de IT-kwalificaties kijkt.
