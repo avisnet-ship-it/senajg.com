@@ -1,8 +1,8 @@
 ```text
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
+(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
 Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 ```
@@ -31,7 +31,7 @@ Los cuatro repositorios, en el orden oficial:
 
 ## Versión
 
-1. Versión actual: **v5.2.11** (SenaJG-rev.155), del 14/12/2026.
+1. Versión actual: **v5.2.12** (SenaJG-rev.157), del 14/12/2026.
 2. La primera versión de este sitio fue la v4.0.0 (SenaJG-rev.58), del 30/10/2026: el dominio internacional, senajg.com, para el sitio en inglés.
 3. Cada versión tiene una página de Release en este repositorio, con el resumen de lo que cambió: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. El proceso de versión (tags, branches y Releases) está en `VERSIONING.md`, en el repositorio privado del proyecto, `avisnet-ship-it/privado`.

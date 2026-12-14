@@ -1,8 +1,8 @@
 ```text
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
+(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
 Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 ```
@@ -31,7 +31,7 @@ Sena JG सूचना प्रौद्योगिकी के पेशे
 
 ## संस्करण
 
-1. वर्तमान संस्करण: **v5.2.11** (SenaJG-rev.155), 14/12/2026 का।
+1. वर्तमान संस्करण: **v5.2.12** (SenaJG-rev.157), 14/12/2026 का।
 2. इस वेबसाइट का पहला संस्करण v4.0.0 (SenaJG-rev.58) था, 30/10/2026 का: अंग्रेज़ी वेबसाइट के लिए अंतरराष्ट्रीय डोमेन, senajg.com।
 3. हर संस्करण का इस रिपॉज़िटरी में एक Release पेज है, जिसमें बदलावों का सारांश है: <https://github.com/avisnet-ship-it/senajg.com/releases>।
 4. संस्करण की प्रक्रिया (टैग, ब्रांच और Release) परियोजना की निजी रिपॉज़िटरी, `avisnet-ship-it/privado`, की `VERSIONING.md` फ़ाइल में है।
