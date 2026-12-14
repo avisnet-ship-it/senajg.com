@@ -31,11 +31,10 @@ Os quatro repositórios, na ordem oficial:
 
 ## Versão
 
-1. Versão atual: **v5.2.12** (SenaJG-rev.157), de 14/12/2026.
+1. Versão atual: **v5.2.13** (SenaJG-rev.158), de 14/12/2026.
 2. A primeira versão deste site foi a v4.0.0 (SenaJG-rev.58), de 30/10/2026: o domínio internacional, senajg.com, para o site em inglês.
 3. Cada versão tem uma página de Release neste repositório, com o resumo do que mudou: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. O processo de versão (tags, branches e Releases) está no `VERSIONING.md` do repositório privado do projeto, `avisnet-ship-it/privado`.
-5. Os arquivos dos agentes de IA daqui lembram os agentes de lê-lo antes de agir.
 
 ## Onde está cada página
 
@@ -76,17 +75,16 @@ Os quatro repositórios, na ordem oficial:
       11. irlandês: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) e [`README.html`](/translations/ga/README.html); cópia de leitura: [`README-IRISH.md`](/README-IRISH.md).
    5. Os nomes seguem o padrão de mercado: `README` em maiúsculas, com a extensão de cada formato, também nas traduções. Cada tradução fica em `translations/<código>/`, como no padrão de mercado, e o `README.html` dela é a página canônica da língua. Na raiz, o `README-<LÍNGUA>` é uma mera cópia de cada tradução, e a página dele aponta, no canonical, para a da tradução.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
-3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
-4. **O perfil do autor:** `PROFILE.md`, `PROFILE.txt` e `PROFILE.html`, em inglês; cada tradução em `translations/<código>/PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua; na raiz, o `PROFILE-<LÍNGUA>` é uma mera cópia de cada tradução.
-5. `CNAME`: o domínio próprio (`senajg.com`).
-6. `.nojekyll`: publica os arquivos exatamente como estão.
-7. `.gitattributes`: as regras do Git para os arquivos (fim de linha e imagens como binário).
-8. `robots.txt`: o único que os buscadores leem no domínio; aponta o sitemap.
-9. `sitemap.xml`: um mapa único com todas as páginas do site e, desde a rev.82, as páginas do leia-me.
-10. `404.html`: a página de erro, com um botão para a página inicial.
-11. `favicon.ico`: o ícone da aba do navegador (mandala azul, 16, 32 e 48 px).
-12. `apple-touch-icon.png`: o ícone de 180×180 para quem salva o site na tela inicial do iPhone ou do iPad.
-13. `assets/`: as capas dos cartões e os ícones das páginas principais, e também:
+3. **O perfil do autor:** `PROFILE.md`, `PROFILE.txt` e `PROFILE.html`, em inglês; cada tradução em `translations/<código>/PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua; na raiz, o `PROFILE-<LÍNGUA>` é uma mera cópia de cada tradução.
+4. `CNAME`: o domínio próprio (`senajg.com`).
+5. `.nojekyll`: publica os arquivos exatamente como estão.
+6. `.gitattributes`: as regras do Git para os arquivos (fim de linha e imagens como binário).
+7. `robots.txt`: o único que os buscadores leem no domínio; aponta o sitemap.
+8. `sitemap.xml`: um mapa único com todas as páginas do site e, desde a rev.82, as páginas do leia-me.
+9. `404.html`: a página de erro, com um botão para a página inicial.
+10. `favicon.ico`: o ícone da aba do navegador (mandala azul, 16, 32 e 48 px).
+11. `apple-touch-icon.png`: o ícone de 180×180 para quem salva o site na tela inicial do iPhone ou do iPad.
+12. `assets/`: as capas dos cartões e os ícones das páginas principais, e também:
     1. `aco-escovado.js`: os botões de metal que giram;
     2. `seta-voltar.js`: a seta do botão Voltar, que gira;
     3. as fotos do espelho da cidade dos botões do Kindle: `mirror-city.webp` e `mirror-eagle.webp`;

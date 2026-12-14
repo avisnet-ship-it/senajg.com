@@ -83,6 +83,7 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
    4. .github/copilot-instructions.md: letto da GitHub Copilot, in questa cartella, con questo nome e con queste lettere, maiuscole e minuscole.
    5. Aggiornamento del 01/12/2026 (decisione dell'autore): ciascuno di questi file resta sotto i 32 KiB, perché Codex legge al massimo 32 KiB dei file di istruzioni e taglia il resto senza alcun avviso. Ciò che non ci sta va, in ordine di importanza e parola per parola, in AGENTS.continuation.md, nella radice del repository, che i quattro file citano; Claude Code e Gemini CLI lo caricano con l'import @./AGENTS.continuation.md, nella loro ultima riga. Ogni file ha il suo specchio in portoghese, con la traduzione esatta (<NOME>-PORTUGUESE.md e AGENTS-PORTUGUESE.continuation.md), e il suo .html e il suo .txt.
    6. Aggiornamento del 08/12/2026 (decisione dell'autore): non c'è CODEX.md. Codex legge AGENTS.md: "Codex reads AGENTS.md files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+   7. Aggiornamento del 14/12/2026 (decisione dell'autore): i file degli agenti di IA restano solo nel repository privato; i repository pubblici non li hanno più. Gli ordini per gli agenti di ogni repository pubblico sono nel repository privato, in agentes/<repository>/.
 3. Il leggimi, i file per le persone:
    1. README.md: in inglese.
       1. È il testo canonico di redazione: ogni modifica comincia da qui.
@@ -186,6 +187,7 @@ Leggi prima questo. Sono le linee guida inviolabili dell'autore.
 
 1. Si chiamano "IMPORTANTE: Linee guida inviolabili" (in inglese, "IMPORTANT: Unbreakable Guidelines"; in portoghese, "Importante: Diretrizes inquebráveis").
 2. Aprono AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md e, nel repository privato, VERSIONING.md, e ovunque debbano stare.
+   1. Dal 14/12/2026, solo nel repository privato (decisione dell'autore).
 3. In quei file vengono prima in inglese e poi in portoghese del Brasile.
 
 11. Roadmap, goal e feature: cosa va in ciascuno

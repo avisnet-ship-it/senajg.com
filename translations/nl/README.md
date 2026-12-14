@@ -31,11 +31,10 @@ De vier repository's, in de officiële volgorde:
 
 ## Versie
 
-1. Huidige versie: **v5.2.12** (SenaJG-rev.157), van 14-12-2026.
+1. Huidige versie: **v5.2.13** (SenaJG-rev.158), van 14-12-2026.
 2. De eerste versie van deze website was v4.0.0 (SenaJG-rev.58), van 30-10-2026: het internationale domein, senajg.com, voor de website in het Engels.
 3. Elke versie heeft een Release-pagina in deze repository, met een samenvatting van wat er is veranderd: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Het versieproces (tags, branches en Releases) staat in `VERSIONING.md`, in de privérepository van het project, `avisnet-ship-it/privado`.
-5. De bestanden voor AI-agents in deze repository herinneren de agents eraan dat bestand te lezen voordat ze iets doen.
 
 ## Waar elke pagina staat
 
@@ -76,17 +75,16 @@ De vier repository's, in de officiële volgorde:
       11. Iers: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) en [`README.html`](/translations/ga/README.html); leesexemplaar: [`README-IRISH.md`](/README-IRISH.md).
    5. De namen volgen de marktstandaard: `README` in hoofdletters, met de extensie van elk formaat, ook in de vertalingen. Elke vertaling staat in `translations/<code>/`, zoals in de marktstandaard, en haar `README.html` is de canonieke pagina van de taal. In de hoofdmap is `README-<TAAL>` een gewone kopie van elke vertaling, en haar pagina verwijst in de canonical naar die van de vertaling.
    6. Alle bestanden zijn in UTF-8, in alle talen.
-3. **De bestanden voor AI-agents,** met de instructies voor de agents, die naar de privérepository leiden, elk met zijn `.txt` en zijn `.html`: `AGENTS.md`, het hoofdbestand, en zijn identieke kopieën `CLAUDE.md`, `GEMINI.md` en `.github/copilot-instructions.md`; het vervolg, `AGENTS.continuation.md`; en de spiegels in het Portugees, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` en `AGENTS-PORTUGUESE.continuation.md`.
-4. **Het profiel van de auteur:** `PROFILE.md`, `PROFILE.txt` en `PROFILE.html`, in het Engels; elke vertaling in `translations/<code>/PROFILE.md`, met de `.txt` en de `.html`, de canonieke pagina van de taal; in de hoofdmap is `PROFILE-<TAAL>` een gewone kopie van elke vertaling.
-5. `CNAME`: het eigen domein (`senajg.com`).
-6. `.nojekyll`: publiceert de bestanden precies zoals ze zijn.
-7. `.gitattributes`: de Git-regels voor de bestanden (regeleinden, en afbeeldingen als binair).
-8. `robots.txt`: de enige `robots.txt` die zoekmachines in het domein lezen; hij verwijst naar de sitemap.
-9. `sitemap.xml`: één sitemap met alle pagina's van de website en, sinds rev.82, de leesmij-pagina's.
-10. `404.html`: de foutpagina, met een knop naar de startpagina.
-11. `favicon.ico`: het pictogram op het tabblad van de browser (blauwe mandala, 16, 32 en 48 px).
-12. `apple-touch-icon.png`: het pictogram van 180×180 voor wie de website op het beginscherm van een iPhone of iPad zet.
-13. `assets/`: de omslagen op de kaarten en de pictogrammen van de hoofdpagina's, en ook:
+3. **Het profiel van de auteur:** `PROFILE.md`, `PROFILE.txt` en `PROFILE.html`, in het Engels; elke vertaling in `translations/<code>/PROFILE.md`, met de `.txt` en de `.html`, de canonieke pagina van de taal; in de hoofdmap is `PROFILE-<TAAL>` een gewone kopie van elke vertaling.
+4. `CNAME`: het eigen domein (`senajg.com`).
+5. `.nojekyll`: publiceert de bestanden precies zoals ze zijn.
+6. `.gitattributes`: de Git-regels voor de bestanden (regeleinden, en afbeeldingen als binair).
+7. `robots.txt`: de enige `robots.txt` die zoekmachines in het domein lezen; hij verwijst naar de sitemap.
+8. `sitemap.xml`: één sitemap met alle pagina's van de website en, sinds rev.82, de leesmij-pagina's.
+9. `404.html`: de foutpagina, met een knop naar de startpagina.
+10. `favicon.ico`: het pictogram op het tabblad van de browser (blauwe mandala, 16, 32 en 48 px).
+11. `apple-touch-icon.png`: het pictogram van 180×180 voor wie de website op het beginscherm van een iPhone of iPad zet.
+12. `assets/`: de omslagen op de kaarten en de pictogrammen van de hoofdpagina's, en ook:
     1. `aco-escovado.js`: de draaiende metalen knoppen;
     2. `seta-voltar.js`: de draaiende pijl van de knop Terug;
     3. de foto's van de stadsspiegel op de Kindle-knoppen: `mirror-city.webp` en `mirror-eagle.webp`;

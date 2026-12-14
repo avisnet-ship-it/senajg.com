@@ -31,11 +31,10 @@ Kolejność | Nazwa | Witryna | Oficjalna nazwa na GitHubie | Co to jest
 Wersja
 ------
 
-1. Aktualna wersja: v5.2.12 (SenaJG-rev.157), z 14.12.2026.
+1. Aktualna wersja: v5.2.13 (SenaJG-rev.158), z 14.12.2026.
 2. Pierwszą wersją tej witryny była v4.0.0 (SenaJG-rev.58), z 30.10.2026: domena międzynarodowa, senajg.com, dla witryny w języku angielskim.
 3. Każda wersja ma w tym repozytorium stronę Release z podsumowaniem zmian: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Proces wersjonowania (tagi, gałęzie i Release) jest opisany w pliku VERSIONING.md, w prywatnym repozytorium projektu, avisnet-ship-it/privado.
-5. Pliki agentów AI w tym repozytorium przypominają agentom, aby przeczytali ten plik przed działaniem.
 
 Gdzie jest każda strona
 -----------------------
@@ -78,17 +77,16 @@ Pliki
       11. irlandzki: translations/ga/README.md (/translations/ga/README.md), README.txt (/translations/ga/README.txt) i README.html (/translations/ga/README.html); kopia do czytania: README-IRISH.md (/README-IRISH.md).
    5. Nazwy są zgodne ze standardem rynkowym: README wielkimi literami, z rozszerzeniem każdego formatu, także w tłumaczeniach. Każde tłumaczenie jest w translations/<kod>/, jak w standardzie rynkowym, a jego README.html jest stroną kanoniczną danego języka. W katalogu głównym README-<JĘZYK> jest zwykłą kopią każdego tłumaczenia, a jej strona wskazuje w canonical stronę tłumaczenia.
    6. Wszystkie pliki są w UTF-8, we wszystkich językach.
-3. Pliki agentów AI, z instrukcjami dla agentów, prowadzące do prywatnego repozytorium, każdy ze swoim .txt i swoim .html: AGENTS.md, plik główny, i jego identyczne kopie CLAUDE.md, GEMINI.md i .github/copilot-instructions.md; ciąg dalszy, AGENTS.continuation.md; oraz lustrzane wersje po portugalsku, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md i AGENTS-PORTUGUESE.continuation.md.
-4. Profil autora: PROFILE.md, PROFILE.txt i PROFILE.html, po angielsku; każde tłumaczenie w translations/<kod>/PROFILE.md, z .txt i .html, stroną kanoniczną danego języka; w katalogu głównym PROFILE-<JĘZYK> jest zwykłą kopią każdego tłumaczenia.
-5. CNAME: własna domena (senajg.com).
-6. .nojekyll: publikuje pliki dokładnie takie, jakie są.
-7. .gitattributes: reguły Git dla plików (końce wierszy i obrazy jako pliki binarne).
-8. robots.txt: jedyny plik robots.txt, który wyszukiwarki czytają w domenie; wskazuje mapę witryny.
-9. sitemap.xml: jedna mapa witryny ze wszystkimi stronami witryny i, od rev.82, ze stronami readme.
-10. 404.html: strona błędu z przyciskiem do strony głównej.
-11. favicon.ico: ikona karty przeglądarki (niebieska mandala, 16, 32 i 48 px).
-12. apple-touch-icon.png: ikona 180×180 dla osób, które zapisują witrynę na ekranie głównym iPhone'a lub iPada.
-13. assets/: okładki na kartach i ikony stron głównych, a także:
+3. Profil autora: PROFILE.md, PROFILE.txt i PROFILE.html, po angielsku; każde tłumaczenie w translations/<kod>/PROFILE.md, z .txt i .html, stroną kanoniczną danego języka; w katalogu głównym PROFILE-<JĘZYK> jest zwykłą kopią każdego tłumaczenia.
+4. CNAME: własna domena (senajg.com).
+5. .nojekyll: publikuje pliki dokładnie takie, jakie są.
+6. .gitattributes: reguły Git dla plików (końce wierszy i obrazy jako pliki binarne).
+7. robots.txt: jedyny plik robots.txt, który wyszukiwarki czytają w domenie; wskazuje mapę witryny.
+8. sitemap.xml: jedna mapa witryny ze wszystkimi stronami witryny i, od rev.82, ze stronami readme.
+9. 404.html: strona błędu z przyciskiem do strony głównej.
+10. favicon.ico: ikona karty przeglądarki (niebieska mandala, 16, 32 i 48 px).
+11. apple-touch-icon.png: ikona 180×180 dla osób, które zapisują witrynę na ekranie głównym iPhone'a lub iPada.
+12. assets/: okładki na kartach i ikony stron głównych, a także:
     1. aco-escovado.js: obracające się metalowe przyciski;
     2. seta-voltar.js: obracająca się strzałka przycisku Wstecz;
     3. zdjęcia lustra miasta na przyciskach Kindle: mirror-city.webp i mirror-eagle.webp;

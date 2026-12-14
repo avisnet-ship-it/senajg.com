@@ -31,11 +31,10 @@ The four repositories, in the official order:
 
 ## Version
 
-1. Current version: **v5.2.12** (SenaJG-rev.157), of 2026-12-14.
+1. Current version: **v5.2.13** (SenaJG-rev.158), of 2026-12-14.
 2. The first version of this website was v4.0.0 (SenaJG-rev.58), of 2026-10-30: the international domain, senajg.com, for the website in English.
 3. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. The version process (tags, branches and Releases) is in `VERSIONING.md`, in the project's private repository, `avisnet-ship-it/privado`.
-5. The AI agent files here remind the agents to read it before acting.
 
 ## Where each page is
 
@@ -76,17 +75,16 @@ The four repositories, in the official order:
       11. Irish: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) and [`README.html`](/translations/ga/README.html); reading copy: [`README-IRISH.md`](/README-IRISH.md).
    5. The names follow the market standard: `README` in capitals, with the extension of each format, also in the translations. Each translation is in `translations/<code>/`, as in the market standard, and its `README.html` is the canonical page of that language. At the root, `README-<LANGUAGE>` is a mere copy of each translation, and its page points to the translation's page in the canonical.
    6. Every file is in UTF-8, in every language.
-3. **The AI agent files,** with the instructions for the agents, pointing to the private repository, each one with its `.txt` and its `.html`: `AGENTS.md`, the main one, and its identical copies `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`; the continuation, `AGENTS.continuation.md`; and the mirrors in Portuguese, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` and `AGENTS-PORTUGUESE.continuation.md`.
-4. **The author's profile:** `PROFILE.md`, `PROFILE.txt` and `PROFILE.html`, in English; each translation in `translations/<code>/PROFILE.md`, with the `.txt` and the `.html`, the canonical page of the language; at the root, `PROFILE-<LANGUAGE>` is a mere copy of each translation.
-5. `CNAME`: the custom domain (`senajg.com`).
-6. `.nojekyll`: publishes the files exactly as they are.
-7. `.gitattributes`: Git rules for the files (line endings, and images as binary).
-8. `robots.txt`: the only one that search engines read on the domain; it points to the sitemap.
-9. `sitemap.xml`: a single map with all the pages of the website and, since rev.82, the readme pages.
-10. `404.html`: the error page, with a button to the home page.
-11. `favicon.ico`: the browser tab icon (blue mandala, 16, 32 and 48 px).
-12. `apple-touch-icon.png`: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
-13. `assets/`: the covers on the cards and the icons of the main pages, and also:
+3. **The author's profile:** `PROFILE.md`, `PROFILE.txt` and `PROFILE.html`, in English; each translation in `translations/<code>/PROFILE.md`, with the `.txt` and the `.html`, the canonical page of the language; at the root, `PROFILE-<LANGUAGE>` is a mere copy of each translation.
+4. `CNAME`: the custom domain (`senajg.com`).
+5. `.nojekyll`: publishes the files exactly as they are.
+6. `.gitattributes`: Git rules for the files (line endings, and images as binary).
+7. `robots.txt`: the only one that search engines read on the domain; it points to the sitemap.
+8. `sitemap.xml`: a single map with all the pages of the website and, since rev.82, the readme pages.
+9. `404.html`: the error page, with a button to the home page.
+10. `favicon.ico`: the browser tab icon (blue mandala, 16, 32 and 48 px).
+11. `apple-touch-icon.png`: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
+12. `assets/`: the covers on the cards and the icons of the main pages, and also:
     1. `aco-escovado.js`: the spinning metal buttons;
     2. `seta-voltar.js`: the spinning arrow of the Back button;
     3. the photos of the city mirror on the Kindle buttons: `mirror-city.webp` and `mirror-eagle.webp`;

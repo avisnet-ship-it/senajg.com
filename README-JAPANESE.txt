@@ -31,11 +31,10 @@ SenaJG のエコシステム
 バージョン
 -----
 
-1. 現在のバージョン：v5.2.12（SenaJG-rev.157）、2026年12月14日。
+1. 現在のバージョン：v5.2.13（SenaJG-rev.158）、2026年12月14日。
 2. このウェブサイトの最初のバージョンは v4.0.0（SenaJG-rev.58）、2026年10月30日です。英語のウェブサイトのための国際ドメイン、senajg.com を使い始めました。
 3. 各バージョンには、このリポジトリに Release のページがあり、変更点の概要が載っています：<https://github.com/avisnet-ship-it/senajg.com/releases>。
 4. バージョンの手順（タグ、ブランチ、Release）は、プロジェクトの非公開リポジトリ avisnet-ship-it/privado の VERSIONING.md にあります。
-5. このリポジトリの AI エージェント用ファイルは、作業の前にそのファイルを読むようエージェントに伝えます。
 
 各ページの場所
 -------
@@ -78,17 +77,16 @@ SenaJG のエコシステム
       11. アイルランド語：translations/ga/README.md (/translations/ga/README.md)、README.txt (/translations/ga/README.txt)、README.html (/translations/ga/README.html)；閲覧用コピー：README-IRISH.md (/README-IRISH.md)
    5. 名前は業界の標準に従います：README は大文字で、形式ごとの拡張子を付けます。翻訳でも同じです。各翻訳は業界の標準どおり translations/<コード>/ にあり、その README.html がその言語の正規ページです。ルートの README-<言語名> は各翻訳の単なるコピーで、そのページは canonical で翻訳のページを指します。
    6. すべてのファイルは、どの言語でも UTF-8 です。
-3. AI エージェント用のファイル： エージェントへの指示が書かれ、非公開リポジトリへ案内します。どれも .txt と .html があります：主ファイルの AGENTS.md と、その同一のコピーの CLAUDE.md、GEMINI.md、.github/copilot-instructions.md。続きの AGENTS.continuation.md。ポルトガル語のミラーの AGENTS-PORTUGUESE.md、CLAUDE-PORTUGUESE.md、GEMINI-PORTUGUESE.md、.github/copilot-instructions-portuguese.md、AGENTS-PORTUGUESE.continuation.md。
-4. 著者のプロフィール： 英語の PROFILE.md、PROFILE.txt、PROFILE.html。各翻訳は translations/<コード>/PROFILE.md にあり、.txt と、その言語の正規ページである .html が付きます。ルートの PROFILE-<言語名> は各翻訳の単なるコピーです。
-5. CNAME：独自ドメイン（senajg.com）。
-6. .nojekyll：ファイルをそのままの形で公開します。
-7. .gitattributes：ファイルに関する Git のルール（改行コードと、画像をバイナリとして扱うこと）。
-8. robots.txt：検索エンジンがこのドメインで読む唯一の robots.txt です。サイトマップの場所を示します。
-9. sitemap.xml：ウェブサイトのすべてのページと、rev.82 からは README のページを載せた、一つだけのサイトマップ。
-10. 404.html：エラーページで、ホームページへのボタンがあります。
-11. favicon.ico：ブラウザーのタブのアイコン（青いマンダラ、16、32、48 px）。
-12. apple-touch-icon.png：iPhone や iPad のホーム画面にウェブサイトを追加する人のための、180×180 のアイコン。
-13. assets/：カードの表紙とメインページのアイコン。ほかに次のものがあります：
+3. 著者のプロフィール： 英語の PROFILE.md、PROFILE.txt、PROFILE.html。各翻訳は translations/<コード>/PROFILE.md にあり、.txt と、その言語の正規ページである .html が付きます。ルートの PROFILE-<言語名> は各翻訳の単なるコピーです。
+4. CNAME：独自ドメイン（senajg.com）。
+5. .nojekyll：ファイルをそのままの形で公開します。
+6. .gitattributes：ファイルに関する Git のルール（改行コードと、画像をバイナリとして扱うこと）。
+7. robots.txt：検索エンジンがこのドメインで読む唯一の robots.txt です。サイトマップの場所を示します。
+8. sitemap.xml：ウェブサイトのすべてのページと、rev.82 からは README のページを載せた、一つだけのサイトマップ。
+9. 404.html：エラーページで、ホームページへのボタンがあります。
+10. favicon.ico：ブラウザーのタブのアイコン（青いマンダラ、16、32、48 px）。
+11. apple-touch-icon.png：iPhone や iPad のホーム画面にウェブサイトを追加する人のための、180×180 のアイコン。
+12. assets/：カードの表紙とメインページのアイコン。ほかに次のものがあります：
     1. aco-escovado.js：回転する金属のボタン
     2. seta-voltar.js：「戻る」ボタンの回転する矢印
     3. Kindle ボタンの街の鏡の写真：mirror-city.webp と mirror-eagle.webp

@@ -31,11 +31,10 @@ Les quatre dépôts, dans l'ordre officiel :
 
 ## Version
 
-1. Version actuelle : **v5.2.12** (SenaJG-rev.157), du 14/12/2026.
+1. Version actuelle : **v5.2.13** (SenaJG-rev.158), du 14/12/2026.
 2. La première version de ce site a été la v4.0.0 (SenaJG-rev.58), du 30/10/2026 : le domaine international, senajg.com, pour le site en anglais.
 3. Chaque version a une page de Release dans ce dépôt, avec le résumé de ce qui a changé : <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Le processus de version (tags, branches et Releases) se trouve dans `VERSIONING.md`, dans le dépôt privé du projet, `avisnet-ship-it/privado`.
-5. Les fichiers des agents d'IA de ce dépôt rappellent aux agents de le lire avant d'agir.
 
 ## Où se trouve chaque page
 
@@ -76,17 +75,16 @@ Les quatre dépôts, dans l'ordre officiel :
       11. irlandais : [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) et [`README.html`](/translations/ga/README.html); copie de lecture : [`README-IRISH.md`](/README-IRISH.md).
    5. Les noms suivent le standard du marché : `README` en majuscules, avec l'extension de chaque format, aussi dans les traductions. Chaque traduction est dans `translations/<code>/`, comme dans le standard du marché, et son `README.html` est la page canonique de la langue. À la racine, `README-<LANGUE>` est une simple copie de chaque traduction, et sa page renvoie, dans le canonical, à celle de la traduction.
    6. Tous les fichiers sont en UTF-8, dans toutes les langues.
-3. **Les fichiers des agents d'IA,** avec les instructions pour les agents, qui mènent au dépôt privé, chacun avec son `.txt` et son `.html` : `AGENTS.md`, le principal, et ses copies identiques `CLAUDE.md`, `GEMINI.md` et `.github/copilot-instructions.md` ; la suite, `AGENTS.continuation.md` ; et les miroirs en portugais, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` et `AGENTS-PORTUGUESE.continuation.md`.
-4. **Le profil de l'auteur :** `PROFILE.md`, `PROFILE.txt` et `PROFILE.html`, en anglais ; chaque traduction dans `translations/<code>/PROFILE.md`, avec le `.txt` et le `.html`, la page canonique de la langue ; à la racine, `PROFILE-<LANGUE>` est une simple copie de chaque traduction.
-5. `CNAME` : le domaine propre (`senajg.com`).
-6. `.nojekyll` : publie les fichiers exactement tels qu'ils sont.
-7. `.gitattributes` : les règles de Git pour les fichiers (fins de ligne, et images en binaire).
-8. `robots.txt` : le seul que les moteurs de recherche lisent sur le domaine ; il indique le sitemap.
-9. `sitemap.xml` : un sitemap unique avec toutes les pages du site et, depuis la rev.82, les pages du lisez-moi.
-10. `404.html` : la page d'erreur, avec un bouton vers la page d'accueil.
-11. `favicon.ico` : l'icône de l'onglet du navigateur (mandala bleu, 16, 32 et 48 px).
-12. `apple-touch-icon.png` : l'icône de 180×180 pour ceux qui enregistrent le site sur l'écran d'accueil d'un iPhone ou d'un iPad.
-13. `assets/` : les couvertures des cartes et les icônes des pages principales, et aussi :
+3. **Le profil de l'auteur :** `PROFILE.md`, `PROFILE.txt` et `PROFILE.html`, en anglais ; chaque traduction dans `translations/<code>/PROFILE.md`, avec le `.txt` et le `.html`, la page canonique de la langue ; à la racine, `PROFILE-<LANGUE>` est une simple copie de chaque traduction.
+4. `CNAME` : le domaine propre (`senajg.com`).
+5. `.nojekyll` : publie les fichiers exactement tels qu'ils sont.
+6. `.gitattributes` : les règles de Git pour les fichiers (fins de ligne, et images en binaire).
+7. `robots.txt` : le seul que les moteurs de recherche lisent sur le domaine ; il indique le sitemap.
+8. `sitemap.xml` : un sitemap unique avec toutes les pages du site et, depuis la rev.82, les pages du lisez-moi.
+9. `404.html` : la page d'erreur, avec un bouton vers la page d'accueil.
+10. `favicon.ico` : l'icône de l'onglet du navigateur (mandala bleu, 16, 32 et 48 px).
+11. `apple-touch-icon.png` : l'icône de 180×180 pour ceux qui enregistrent le site sur l'écran d'accueil d'un iPhone ou d'un iPad.
+12. `assets/` : les couvertures des cartes et les icônes des pages principales, et aussi :
     1. `aco-escovado.js` : les boutons de métal qui tournent ;
     2. `seta-voltar.js` : la flèche du bouton Retour, qui tourne ;
     3. les photos du miroir de la ville des boutons Kindle : `mirror-city.webp` et `mirror-eagle.webp` ;

@@ -31,11 +31,10 @@ De fyra repositorierna, i den officiella ordningen:
 
 ## Version
 
-1. Aktuell version: **v5.2.12** (SenaJG-rev.157), från 2026-12-14.
+1. Aktuell version: **v5.2.13** (SenaJG-rev.158), från 2026-12-14.
 2. Den första versionen av den här webbplatsen var v4.0.0 (SenaJG-rev.58), från 2026-10-30: den internationella domänen, senajg.com, för webbplatsen på engelska.
 3. Varje version har en Release-sida i det här repositoriet, med en sammanfattning av vad som ändrades: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Versionsprocessen (taggar, grenar och Releases) finns i `VERSIONING.md`, i projektets privata repositorium, `avisnet-ship-it/privado`.
-5. AI-agenternas filer i det här repositoriet påminner agenterna om att läsa den filen innan de gör något.
 
 ## Var varje sida finns
 
@@ -76,17 +75,16 @@ De fyra repositorierna, i den officiella ordningen:
       11. iriska: [`translations/ga/README.md`](/translations/ga/README.md), [`README.txt`](/translations/ga/README.txt) och [`README.html`](/translations/ga/README.html); läsexemplar: [`README-IRISH.md`](/README-IRISH.md).
    5. Namnen följer marknadsstandarden: `README` med versaler, med filändelsen för varje format, även i översättningarna. Varje översättning ligger i `translations/<kod>/`, som i marknadsstandarden, och dess `README.html` är språkets kanoniska sida. I roten är `README-<SPRÅK>` en ren kopia av varje översättning, och dess sida pekar i canonical på översättningens sida.
    6. Alla filer är i UTF-8, på alla språk.
-3. **AI-agenternas filer,** med instruktionerna för agenterna, som leder till det privata repositoriet, var och en med sin `.txt` och sin `.html`: `AGENTS.md`, huvudfilen, och dess identiska kopior `CLAUDE.md`, `GEMINI.md` och `.github/copilot-instructions.md`; fortsättningen, `AGENTS.continuation.md`; och speglingarna på portugisiska, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` och `AGENTS-PORTUGUESE.continuation.md`.
-4. **Författarens profil:** `PROFILE.md`, `PROFILE.txt` och `PROFILE.html`, på engelska; varje översättning i `translations/<kod>/PROFILE.md`, med `.txt` och `.html`, språkets kanoniska sida; i roten är `PROFILE-<SPRÅK>` en ren kopia av varje översättning.
-5. `CNAME`: den egna domänen (`senajg.com`).
-6. `.nojekyll`: publicerar filerna exakt som de är.
-7. `.gitattributes`: Git-reglerna för filerna (radslut och bilder som binära filer).
-8. `robots.txt`: den enda `robots.txt` som sökmotorerna läser i domänen; den pekar ut webbplatskartan.
-9. `sitemap.xml`: en enda webbplatskarta med alla webbplatsens sidor och, sedan rev.82, readme-sidorna.
-10. `404.html`: felsidan, med en knapp till startsidan.
-11. `favicon.ico`: ikonen i webbläsarfliken (blå mandala, 16, 32 och 48 px).
-12. `apple-touch-icon.png`: ikonen på 180×180 för den som sparar webbplatsen på hemskärmen på en iPhone eller iPad.
-13. `assets/`: omslagen på korten och ikonerna på huvudsidorna, och dessutom:
+3. **Författarens profil:** `PROFILE.md`, `PROFILE.txt` och `PROFILE.html`, på engelska; varje översättning i `translations/<kod>/PROFILE.md`, med `.txt` och `.html`, språkets kanoniska sida; i roten är `PROFILE-<SPRÅK>` en ren kopia av varje översättning.
+4. `CNAME`: den egna domänen (`senajg.com`).
+5. `.nojekyll`: publicerar filerna exakt som de är.
+6. `.gitattributes`: Git-reglerna för filerna (radslut och bilder som binära filer).
+7. `robots.txt`: den enda `robots.txt` som sökmotorerna läser i domänen; den pekar ut webbplatskartan.
+8. `sitemap.xml`: en enda webbplatskarta med alla webbplatsens sidor och, sedan rev.82, readme-sidorna.
+9. `404.html`: felsidan, med en knapp till startsidan.
+10. `favicon.ico`: ikonen i webbläsarfliken (blå mandala, 16, 32 och 48 px).
+11. `apple-touch-icon.png`: ikonen på 180×180 för den som sparar webbplatsen på hemskärmen på en iPhone eller iPad.
+12. `assets/`: omslagen på korten och ikonerna på huvudsidorna, och dessutom:
     1. `aco-escovado.js`: de roterande metallknapparna;
     2. `seta-voltar.js`: den roterande pilen på knappen Tillbaka;
     3. fotona av stadsspegeln på Kindle-knapparna: `mirror-city.webp` och `mirror-eagle.webp`;

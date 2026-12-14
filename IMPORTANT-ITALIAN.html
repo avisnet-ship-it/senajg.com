@@ -180,6 +180,7 @@ Co-developed-by: Anthropic Claude &lt;noreply@anthropic.com&gt;
 <li><code>.github/copilot-instructions.md</code>: letto da GitHub Copilot, in questa cartella, con questo nome e con queste lettere, maiuscole e minuscole.</li>
 <li><strong>Aggiornamento del 01/12/2026 (decisione dell'autore):</strong> ciascuno di questi file resta sotto i 32 KiB, perché Codex legge al massimo 32 KiB dei file di istruzioni e taglia il resto senza alcun avviso. Ciò che non ci sta va, in ordine di importanza e parola per parola, in <code>AGENTS.continuation.md</code>, nella radice del repository, che i quattro file citano; Claude Code e Gemini CLI lo caricano con l'import <code>@./AGENTS.continuation.md</code>, nella loro ultima riga. Ogni file ha il suo specchio in portoghese, con la traduzione esatta (<code>&lt;NOME&gt;-PORTUGUESE.md</code> e <code>AGENTS-PORTUGUESE.continuation.md</code>), e il suo <code>.html</code> e il suo <code>.txt</code>.</li>
 <li><strong>Aggiornamento del 08/12/2026 (decisione dell'autore):</strong> non c'è <code>CODEX.md</code>. Codex legge <code>AGENTS.md</code>: &quot;Codex reads <code>AGENTS.md</code> files before doing any work.&quot; (https://learn.chatgpt.com/docs/agent-configuration/agents-md).</li>
+<li><strong>Aggiornamento del 14/12/2026 (decisione dell'autore):</strong> i file degli agenti di IA restano solo nel repository privato; i repository pubblici non li hanno più. Gli ordini per gli agenti di ogni repository pubblico sono nel repository privato, in <code>agentes/&lt;repository&gt;/</code>.</li>
 </ol>
 </li>
 <li><strong>Il leggimi, i file per le persone:</strong>
@@ -326,7 +327,11 @@ Co-developed-by: Anthropic Claude &lt;noreply@anthropic.com&gt;
 <h2>10. Il nome e il posto di queste linee guida</h2>
 <ol>
 <li>Si chiamano &quot;IMPORTANTE: Linee guida inviolabili&quot; (in inglese, &quot;IMPORTANT: Unbreakable Guidelines&quot;; in portoghese, &quot;Importante: Diretrizes inquebráveis&quot;).</li>
-<li>Aprono <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code> e, nel repository privato, <code>VERSIONING.md</code>, e ovunque debbano stare.</li>
+<li>Aprono <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code> e, nel repository privato, <code>VERSIONING.md</code>, e ovunque debbano stare.
+<ol>
+<li>Dal 14/12/2026, solo nel repository privato (decisione dell'autore).</li>
+</ol>
+</li>
 <li>In quei file vengono prima in inglese e poi in portoghese del Brasile.</li>
 </ol>
 <h2>11. Roadmap, goal e feature: cosa va in ciascuno</h2>

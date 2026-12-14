@@ -31,11 +31,10 @@ Reihenfolge | Name | Website | Offizieller Name auf GitHub | Was es ist
 Version
 -------
 
-1. Aktuelle Version: v5.2.12 (SenaJG-rev.157), vom 14.12.2026.
+1. Aktuelle Version: v5.2.13 (SenaJG-rev.158), vom 14.12.2026.
 2. Die erste Version dieser Website war v4.0.0 (SenaJG-rev.58), vom 30.10.2026: die internationale Domain, senajg.com, für die Website auf Englisch.
 3. Jede Version hat in diesem Repository eine Release-Seite mit einer Zusammenfassung der Änderungen: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Der Versionsprozess (Tags, Branches und Releases) steht in VERSIONING.md, im privaten Repository des Projekts, avisnet-ship-it/privado.
-5. Die Dateien für KI-Agenten in diesem Repository erinnern die Agenten daran, diese Datei vor dem Handeln zu lesen.
 
 Wo jede Seite ist
 -----------------
@@ -78,17 +77,16 @@ Dateien
       11. Irisch: translations/ga/README.md (/translations/ga/README.md), README.txt (/translations/ga/README.txt) und README.html (/translations/ga/README.html); Lesekopie: README-IRISH.md (/README-IRISH.md).
    5. Die Namen folgen dem Marktstandard: README in Großbuchstaben, mit der Endung des jeweiligen Formats, auch in den Übersetzungen. Jede Übersetzung liegt in translations/<Code>/, wie im Marktstandard, und ihre README.html ist die kanonische Seite der Sprache. Im Stammverzeichnis ist README-<SPRACHE> eine bloße Kopie jeder Übersetzung, und ihre Seite verweist im Canonical auf die Seite der Übersetzung.
    6. Alle Dateien sind in UTF-8, in allen Sprachen.
-3. Die Dateien für KI-Agenten, mit den Anweisungen für die Agenten, die zum privaten Repository führen, jede mit ihrer .txt und ihrer .html: AGENTS.md, die Hauptdatei, und ihre identischen Kopien CLAUDE.md, GEMINI.md und .github/copilot-instructions.md; die Fortsetzung, AGENTS.continuation.md; und die Spiegel auf Portugiesisch, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md und AGENTS-PORTUGUESE.continuation.md.
-4. Das Profil des Autors: PROFILE.md, PROFILE.txt und PROFILE.html, auf Englisch; jede Übersetzung in translations/<Code>/PROFILE.md, mit der .txt und der .html, der kanonischen Seite der Sprache; im Stammverzeichnis ist PROFILE-<SPRACHE> eine bloße Kopie jeder Übersetzung.
-5. CNAME: die eigene Domain (senajg.com).
-6. .nojekyll: veröffentlicht die Dateien genau so, wie sie sind.
-7. .gitattributes: die Git-Regeln für die Dateien (Zeilenenden und Bilder als Binärdateien).
-8. robots.txt: die einzige robots.txt, die Suchmaschinen in der Domain lesen; sie verweist auf die Sitemap.
-9. sitemap.xml: eine einzige Sitemap mit allen Seiten der Website und, seit rev.82, den Readme-Seiten.
-10. 404.html: die Fehlerseite, mit einer Schaltfläche zur Startseite.
-11. favicon.ico: das Symbol im Browser-Tab (blaues Mandala, 16, 32 und 48 px).
-12. apple-touch-icon.png: das Symbol mit 180×180 für alle, die die Website auf dem Home-Bildschirm eines iPhone oder iPad speichern.
-13. assets/: die Cover auf den Karten und die Symbole der Hauptseiten, außerdem:
+3. Das Profil des Autors: PROFILE.md, PROFILE.txt und PROFILE.html, auf Englisch; jede Übersetzung in translations/<Code>/PROFILE.md, mit der .txt und der .html, der kanonischen Seite der Sprache; im Stammverzeichnis ist PROFILE-<SPRACHE> eine bloße Kopie jeder Übersetzung.
+4. CNAME: die eigene Domain (senajg.com).
+5. .nojekyll: veröffentlicht die Dateien genau so, wie sie sind.
+6. .gitattributes: die Git-Regeln für die Dateien (Zeilenenden und Bilder als Binärdateien).
+7. robots.txt: die einzige robots.txt, die Suchmaschinen in der Domain lesen; sie verweist auf die Sitemap.
+8. sitemap.xml: eine einzige Sitemap mit allen Seiten der Website und, seit rev.82, den Readme-Seiten.
+9. 404.html: die Fehlerseite, mit einer Schaltfläche zur Startseite.
+10. favicon.ico: das Symbol im Browser-Tab (blaues Mandala, 16, 32 und 48 px).
+11. apple-touch-icon.png: das Symbol mit 180×180 für alle, die die Website auf dem Home-Bildschirm eines iPhone oder iPad speichern.
+12. assets/: die Cover auf den Karten und die Symbole der Hauptseiten, außerdem:
     1. aco-escovado.js: die sich drehenden Metallschaltflächen;
     2. seta-voltar.js: der sich drehende Pfeil der Zurück-Schaltfläche;
     3. die Fotos des Stadtspiegels auf den Kindle-Schaltflächen: mirror-city.webp und mirror-eagle.webp;

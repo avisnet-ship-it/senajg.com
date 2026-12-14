@@ -31,11 +31,10 @@ Ordine | Nome | Sito | Nome ufficiale su GitHub | Che cos'è
 Versione
 --------
 
-1. Versione attuale: v5.2.12 (SenaJG-rev.157), del 14/12/2026.
+1. Versione attuale: v5.2.13 (SenaJG-rev.158), del 14/12/2026.
 2. La prima versione di questo sito è stata la v4.0.0 (SenaJG-rev.58), del 30/10/2026: il dominio internazionale, senajg.com, per il sito in inglese.
 3. Ogni versione ha una pagina di Release in questo repository, con il riassunto di ciò che è cambiato: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Il processo di versione (tag, branch e Release) è nel file VERSIONING.md del repository privato del progetto, avisnet-ship-it/privado.
-5. I file degli agenti di IA di questo repository ricordano agli agenti di leggerlo prima di agire.
 
 Dove si trova ogni pagina
 -------------------------
@@ -78,17 +77,16 @@ File
       11. irlandese: translations/ga/README.md (/translations/ga/README.md), README.txt (/translations/ga/README.txt) e README.html (/translations/ga/README.html); copia di lettura: README-IRISH.md (/README-IRISH.md).
    5. I nomi seguono lo standard di mercato: README in maiuscolo, con l'estensione di ogni formato, anche nelle traduzioni. Ogni traduzione è in translations/<codice>/, come nello standard di mercato, e il suo README.html è la pagina canonica della lingua. Nella radice, README-<LINGUA> è una semplice copia di ogni traduzione, e la sua pagina rimanda, nel canonical, a quella della traduzione.
    6. Tutti i file sono in UTF-8, in tutte le lingue.
-3. I file degli agenti di IA, con le istruzioni per gli agenti, che portano al repository privato, ognuno con il suo .txt e il suo .html: AGENTS.md, il principale, e le sue copie identiche CLAUDE.md, GEMINI.md e .github/copilot-instructions.md; la continuazione, AGENTS.continuation.md; e gli specchi in portoghese, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md e AGENTS-PORTUGUESE.continuation.md.
-4. Il profilo dell'autore: PROFILE.md, PROFILE.txt e PROFILE.html, in inglese; ogni traduzione in translations/<codice>/PROFILE.md, con il .txt e l'.html, la pagina canonica della lingua; nella radice, PROFILE-<LINGUA> è una semplice copia di ogni traduzione.
-5. CNAME: il dominio proprio (senajg.com).
-6. .nojekyll: pubblica i file esattamente come sono.
-7. .gitattributes: le regole di Git per i file (fine riga e immagini come binario).
-8. robots.txt: l'unico che i motori di ricerca leggono nel dominio; indica la sitemap.
-9. sitemap.xml: un'unica mappa con tutte le pagine del sito e, dalla rev.82, le pagine del leggimi.
-10. 404.html: la pagina di errore, con un pulsante per la home page.
-11. favicon.ico: l'icona della scheda del browser (mandala blu, 16, 32 e 48 px).
-12. apple-touch-icon.png: l'icona di 180×180 per chi salva il sito sulla schermata Home dell'iPhone o dell'iPad.
-13. assets/: le copertine delle schede e le icone delle pagine principali, e inoltre:
+3. Il profilo dell'autore: PROFILE.md, PROFILE.txt e PROFILE.html, in inglese; ogni traduzione in translations/<codice>/PROFILE.md, con il .txt e l'.html, la pagina canonica della lingua; nella radice, PROFILE-<LINGUA> è una semplice copia di ogni traduzione.
+4. CNAME: il dominio proprio (senajg.com).
+5. .nojekyll: pubblica i file esattamente come sono.
+6. .gitattributes: le regole di Git per i file (fine riga e immagini come binario).
+7. robots.txt: l'unico che i motori di ricerca leggono nel dominio; indica la sitemap.
+8. sitemap.xml: un'unica mappa con tutte le pagine del sito e, dalla rev.82, le pagine del leggimi.
+9. 404.html: la pagina di errore, con un pulsante per la home page.
+10. favicon.ico: l'icona della scheda del browser (mandala blu, 16, 32 e 48 px).
+11. apple-touch-icon.png: l'icona di 180×180 per chi salva il sito sulla schermata Home dell'iPhone o dell'iPad.
+12. assets/: le copertine delle schede e le icone delle pagine principali, e inoltre:
     1. aco-escovado.js: i pulsanti di metallo che girano;
     2. seta-voltar.js: la freccia del pulsante Indietro, che gira;
     3. le foto dello specchio della città dei pulsanti del Kindle: mirror-city.webp e mirror-eagle.webp;

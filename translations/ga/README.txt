@@ -31,11 +31,10 @@ Ord | Ainm | Suíomh | Ainm oifigiúil ar GitHub | Cad é
 Leagan
 ------
 
-1. An leagan reatha: v5.2.12 (SenaJG-rev.157), ón 14/12/2026.
+1. An leagan reatha: v5.2.13 (SenaJG-rev.158), ón 14/12/2026.
 2. Ba é v4.0.0 (SenaJG-rev.58), ón 30/10/2026, an chéad leagan den suíomh seo: an fearann idirnáisiúnta, senajg.com, don suíomh i mBéarla.
 3. Tá leathanach Release ag gach leagan sa stór seo, le hachoimre ar ar athraigh: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Tá próiseas na leaganacha (clibeanna, brainsí agus Releases) sa chomhad VERSIONING.md, i stór príobháideach an tionscadail, avisnet-ship-it/privado.
-5. Meabhraíonn comhaid na ngníomhairí IS sa stór seo do na gníomhairí an comhad sin a léamh sula ndéanann siad aon rud.
 
 Cá bhfuil gach leathanach
 -------------------------
@@ -78,17 +77,16 @@ Comhaid
       11. Gaeilge: translations/ga/README.md (/translations/ga/README.md), README.txt (/translations/ga/README.txt) agus README.html (/translations/ga/README.html); cóip léitheoireachta: README-IRISH.md (/README-IRISH.md).
    5. Leanann na hainmneacha caighdeán an mhargaidh: README i gceannlitreacha, le hiarmhír gach formáide, sna haistriúcháin freisin. Tá gach aistriúchán in translations/<cód>/, mar atá i gcaighdeán an mhargaidh, agus is é a README.html leathanach canónach na teanga. Sa fhréamh, níl i README-<TEANGA> ach cóip de gach aistriúchán, agus díríonn a leathanach, sa canonical, ar leathanach an aistriúcháin.
    6. Tá gach comhad in UTF-8, i ngach teanga.
-3. Comhaid na ngníomhairí IS, le treoracha do na gníomhairí, a threoraíonn chuig an stór príobháideach, gach ceann acu lena .txt agus lena .html féin: AGENTS.md, an príomhchomhad, agus a chóipeanna comhionanna CLAUDE.md, GEMINI.md agus .github/copilot-instructions.md; an leanúint, AGENTS.continuation.md; agus na scátháin i bPortaingéilis, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md agus AGENTS-PORTUGUESE.continuation.md.
-4. Próifíl an údair: PROFILE.md, PROFILE.txt agus PROFILE.html, i mBéarla; gach aistriúchán in translations/<cód>/PROFILE.md, leis an .txt agus leis an .html, leathanach canónach na teanga; sa fhréamh, níl i PROFILE-<TEANGA> ach cóip de gach aistriúchán.
-5. CNAME: an fearann féin (senajg.com).
-6. .nojekyll: foilsíonn sé na comhaid díreach mar atá siad.
-7. .gitattributes: rialacha Git do na comhaid (críocha línte, agus íomhánna mar chomhaid dhénártha).
-8. robots.txt: an t-aon robots.txt a léann innill chuardaigh ar an bhfearann; taispeánann sé an léarscáil suímh.
-9. sitemap.xml: léarscáil suímh amháin le leathanaigh uile an tsuímh agus, ó rev.82, leathanaigh an readme.
-10. 404.html: an leathanach earráide, le cnaipe chuig an leathanach baile.
-11. favicon.ico: deilbhín chluaisín an bhrabhsálaí (mandala gorm, 16, 32 agus 48 px).
-12. apple-touch-icon.png: an deilbhín 180×180 dóibh siúd a shábhálann an suíomh ar scáileán baile iPhone nó iPad.
-13. assets/: na clúdaigh ar na cártaí agus deilbhíní na bpríomhleathanach, agus freisin:
+3. Próifíl an údair: PROFILE.md, PROFILE.txt agus PROFILE.html, i mBéarla; gach aistriúchán in translations/<cód>/PROFILE.md, leis an .txt agus leis an .html, leathanach canónach na teanga; sa fhréamh, níl i PROFILE-<TEANGA> ach cóip de gach aistriúchán.
+4. CNAME: an fearann féin (senajg.com).
+5. .nojekyll: foilsíonn sé na comhaid díreach mar atá siad.
+6. .gitattributes: rialacha Git do na comhaid (críocha línte, agus íomhánna mar chomhaid dhénártha).
+7. robots.txt: an t-aon robots.txt a léann innill chuardaigh ar an bhfearann; taispeánann sé an léarscáil suímh.
+8. sitemap.xml: léarscáil suímh amháin le leathanaigh uile an tsuímh agus, ó rev.82, leathanaigh an readme.
+9. 404.html: an leathanach earráide, le cnaipe chuig an leathanach baile.
+10. favicon.ico: deilbhín chluaisín an bhrabhsálaí (mandala gorm, 16, 32 agus 48 px).
+11. apple-touch-icon.png: an deilbhín 180×180 dóibh siúd a shábhálann an suíomh ar scáileán baile iPhone nó iPad.
+12. assets/: na clúdaigh ar na cártaí agus deilbhíní na bpríomhleathanach, agus freisin:
     1. aco-escovado.js: na cnaipí miotail a chasann;
     2. seta-voltar.js: saighead an chnaipe Siar, a chasann;
     3. grianghraif scáthán na cathrach ar chnaipí Kindle: mirror-city.webp agus mirror-eagle.webp;
