@@ -31,7 +31,7 @@ Die vier Repositorys, in der offiziellen Reihenfolge:
 
 ## Version
 
-1. Aktuelle Version: **v5.2.14** (SenaJG-rev.159), vom 14.12.2026.
+1. Aktuelle Version: **v5.2.15** (SenaJG-rev.160), vom 14.12.2026.
 2. Die erste Version dieser Website war v4.0.0 (SenaJG-rev.58), vom 30.10.2026: die internationale Domain, senajg.com, für die Website auf Englisch.
 3. Jede Version hat in diesem Repository eine Release-Seite mit einer Zusammenfassung der Änderungen: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Der Versionsprozess (Tags, Branches und Releases) steht in `VERSIONING.md`, im privaten Repository des Projekts, `avisnet-ship-it/privado`.

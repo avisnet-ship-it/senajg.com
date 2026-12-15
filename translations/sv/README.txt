@@ -31,7 +31,7 @@ Ordning | Namn | Webbplats | Officiellt namn på GitHub | Vad det är
 Version
 -------
 
-1. Aktuell version: v5.2.14 (SenaJG-rev.159), från 2026-12-14.
+1. Aktuell version: v5.2.15 (SenaJG-rev.160), från 2026-12-14.
 2. Den första versionen av den här webbplatsen var v4.0.0 (SenaJG-rev.58), från 2026-10-30: den internationella domänen, senajg.com, för webbplatsen på engelska.
 3. Varje version har en Release-sida i det här repositoriet, med en sammanfattning av vad som ändrades: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Versionsprocessen (taggar, grenar och Releases) finns i VERSIONING.md, i projektets privata repositorium, avisnet-ship-it/privado.
