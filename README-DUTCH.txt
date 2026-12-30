@@ -31,7 +31,7 @@ Volgorde | Naam | Website | Officiële naam op GitHub | Wat het is
 Versie
 ------
 
-1. Huidige versie: v5.2.17 (SenaJG-rev.165), van 30-12-2026.
+1. Huidige versie: v5.2.18 (SenaJG-rev.166), van 30-12-2026.
 2. De eerste versie van deze website was v4.0.0 (SenaJG-rev.58), van 30-10-2026: het internationale domein, senajg.com, voor de website in het Engels.
 3. Elke versie heeft een Release-pagina in deze repository, met een samenvatting van wat er is veranderd: <https://github.com/avisnet-ship-it/senajg.com/releases>.
 4. Het versieproces (tags, branches en Releases) staat in VERSIONING.md, in de privérepository van het project, avisnet-ship-it/privado.
