@@ -271,17 +271,23 @@
     .tela iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .legenda { margin: 1.1rem 0 0; text-align: center; font-size: 0.95rem; color: var(--texto-suave); }
     .teatro .compra { width: 100%; margin: 1.8rem auto 0; padding: 0; }
-    /* a sinopse (v5.2.16, upgrade.8): a primeira parte da sinopse da página do livro, com as mesmas medidas e cores dela */
+    /* a sinopse do trailer: a descrição do vídeo no YouTube, na língua da página */
     .sinopse { width: 100%; max-width: 42rem; margin: 3.5rem auto 0; }
-    .sinopse h2 { display: flex; align-items: center; gap: 1rem; margin: 0 0 2rem; font-family: var(--fonte-display); font-weight: 400;
+    .sinopse h2 { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.8rem; font-family: var(--fonte-display); font-weight: 400;
                   font-size: 1.6rem; color: var(--ouro); text-align: center; }
     .sinopse h2::before, .sinopse h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(241, 192, 59, 0.55)); }
     .sinopse h2::after { transform: scaleX(-1); }
     .sinopse p { margin: 0 0 1.4rem; }
-    .sinopse .abertura { font-style: italic; font-size: 1.125rem; line-height: 1.8; text-align: center; color: #fff; }
-    .sinopse strong { color: #fff; }
-    .sinopse .subtitulos { padding-left: 1rem; border-left: 3px solid var(--ouro); }
-    .sinopse p:last-child { margin-bottom: 0; }
+    .sinopse .capitulos { width: fit-content; margin: 0 auto 1.8rem; padding: 0; list-style: none; }
+    .sinopse .capitulos li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0.8rem; padding: 0.2rem 0; }
+    .sinopse .capitulos time { color: var(--ouro); }
+    .sinopse .livro { text-align: center; color: #fff; }
+    .sinopse .livro a { color: var(--ouro); }
+    .sinopse .frase { margin: 0 0 1.8rem; padding: 0.2rem 0 0.2rem 1rem; border-left: 3px solid var(--ouro); font-style: italic; font-size: 1.125rem; line-height: 1.8; color: #fff; }
+    .sinopse .frase footer { margin-top: 0.3rem; font-style: normal; font-size: 0.95rem; color: var(--texto-suave); }
+    .sinopse .creditos { font-size: 0.9rem; line-height: 1.7; color: var(--texto-suave); }
+    .sinopse .creditos h3 { margin: 0 0 0.4rem; font-size: 0.9rem; letter-spacing: 0.08em; color: var(--texto); }
+    .sinopse .creditos p { margin: 0 0 0.35rem; }
     .rodape { margin-top: 2.5rem; }
     /* telas baixas (o notebook, o computador com a janela baixa): o cartaz numa linha, para o palco crescer */
     @media (max-height: 760px) and (min-aspect-ratio: 4 / 3) {
@@ -391,7 +397,7 @@
 </svg>
   <div class="barra-idiomas">
     <div class="marca-bloco">
-      <button class="versao-pilula" type="button" data-versao="Website version: v5.2.16 (rev.164)">Website version: v5.2.16 (rev.164)</button>
+      <button class="versao-pilula" type="button" data-versao="Website version: v5.2.17 (rev.165)">Website version: v5.2.17 (rev.165)</button>
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contact: <a href="mailto:Sena%20JG%20%3Ccontact@senajg.com%3E">contact@senajg.com</a></p>
       <p class="sobre-autor"><a href="/about/">About the author</a></p>
@@ -427,18 +433,24 @@
       </a>
     </nav>
     <section class="sinopse" aria-labelledby="titulo-sinopse">
-      <h2 id="titulo-sinopse">Book Synopsis</h2>
-      <p class="abertura">In a world at war, will the meek really inherit the earth?<br>
-        Who will deserve to enjoy the New Land of Peace, Clean and Renewed that will emerge?<br>
-        The answer you need is here in this book, which you will read while enjoying each valuable chapter!<br>
-        Get started now!<br>
-        See about our present and future, and also about being well, on a planet like today.<br>
-        See the cosmic function of Christ, and the evolutionary transformation that brings us closer to Him.</p>
-      <p class="subtitulos"><strong>The Cosmic Christ – Who Will Remain on the New Earth That Is Coming<br>
-        The Solar Lamb – The Transfiguration of Humanity in Christ</strong></p>
-      <p>Prepare yourself to feel better with every chapter.</p>
-      <p><strong>Jesus / Yeshua:</strong> A transformative journey that reveals the greatest secret of human evolution: Christ did not come only as a historical man, but as the first of a new spiritual species — and you are destined to become part of it.</p>
-      <p>In this channeled work of profound spiritual inspiration, dive into a revolutionary vision of Christic consciousness as the next evolutionary leap of humanity. Through 33 illuminating chapters, discover that the Second Coming is not an external event, but a collective inner awakening already underway.</p>
+      <h2 id="titulo-sinopse">Trailer Synopsis</h2>
+      <ol class="capitulos">
+        <li><time datetime="PT0M0S">00:00</time> <span>Human awakening</span></li>
+        <li><time datetime="PT0M49S">00:49</time> <span>The Earth and the Solar System</span></li>
+        <li><time datetime="PT1M15S">01:15</time> <span>Astronomical expansion</span></li>
+        <li><time datetime="PT1M39S">01:39</time> <span>Divine confluence</span></li>
+        <li><time datetime="PT2M16S">02:16</time> <span>The return to the human being</span></li>
+      </ol>
+      <p>Through real people and real encounters, a transformation can begin from the inside out. In just over 3 minutes, a journey unfolds—starting in everyday life (at home, at work, on the street, at school), traversing the Earth, the Sun, the Milky Way, and the cosmic web, only to return to the human heart. And what if the Second Coming were, in fact, the awakening of Christ within many?</p>
+      <p class="livro"><a href="../">The Cosmic Christ — Awakening the Solar Consciousness Within Humanity</a>, a book by Sena JG.</p>
+      <blockquote class="frase">“By tuning into Universal Cosmic Consciousness, the human being attains the perfection they so deeply long for.”<footer>— Written by Sena JG at the age of 10.</footer></blockquote>
+      <div class="creditos">
+        <h3>CREDITS:</h3>
+        <p>Text, script, and direction: Sena JG</p>
+        <p>Milky Way, galaxies, and cosmic web: illustrative models and simulations; these are not photographs or observational data.</p>
+        <p>Scenes of the Earth and Moon, and the outline of the Americas: NASA textures (Blue Marble and clouds: NASA Earth Observatory / Reto Stöckli; Moon: NASA SVS, LRO/LROC) — not endorsed by NASA.</p>
+        <p>Original soundtrack.</p>
+      </div>
     </section>
   </main>
 
